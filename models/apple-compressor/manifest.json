@@ -1,0 +1,499 @@
+{
+  "copied_at": "2026-10-02T01:41:14.476010+00:00",
+  "compressor_version": "5.0",
+  "compressor_build": "445222",
+  "files": [
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/GatingParameters.json",
+      "path": "frc/GatingParameters.json",
+      "bytes": 2193,
+      "sha256": "d09af056f9fe0795ea0e1f124d6e2c643ba2889dd33a02308c50b987661fc2df"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Info.plist",
+      "path": "frc/Info.plist",
+      "bytes": 1271,
+      "sha256": "85d6454353b2828e3d0247c5e636fd65cebb39773abb810f4fb36f2fd1157a24"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H13.espresso.hwx",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H13.espresso.hwx",
+      "bytes": 52133888,
+      "sha256": "756dbb009d68f545e67a9e1886b472f67b8f0bbd9b50dbe87ef5d921c0cdca7b"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H13.espresso.precompilation_info",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H13.espresso.precompilation_info",
+      "bytes": 7035,
+      "sha256": "20f332f29b8df94c9a4cf9c09a7b4ebeb4e96c2ff64ef10330ad84c3c751dffe"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H14.espresso.hwx",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H14.espresso.hwx",
+      "bytes": 21544960,
+      "sha256": "9f57de5bfd04eb3710bd27c55c83128530a41ad9c28cabf1b1670a648720fc63"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H14.espresso.precompilation_info",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H14.espresso.precompilation_info",
+      "bytes": 7035,
+      "sha256": "20f332f29b8df94c9a4cf9c09a7b4ebeb4e96c2ff64ef10330ad84c3c751dffe"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H15.espresso.hwx",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H15.espresso.hwx",
+      "bytes": 21463040,
+      "sha256": "9b384423aee965f33c712cba8b617f90f0891efa2927c60d7d9cbb5dad2063c3"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H15.espresso.precompilation_info",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H15.espresso.precompilation_info",
+      "bytes": 7035,
+      "sha256": "20f332f29b8df94c9a4cf9c09a7b4ebeb4e96c2ff64ef10330ad84c3c751dffe"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H16.espresso.hwx",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H16.espresso.hwx",
+      "bytes": 23576576,
+      "sha256": "5fb1f5c7bdf6832e7b107fabd5b5411312fa894dd17e5fc121e7f6ec5b1657a1"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H16.espresso.precompilation_info",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H16.espresso.precompilation_info",
+      "bytes": 7035,
+      "sha256": "20f332f29b8df94c9a4cf9c09a7b4ebeb4e96c2ff64ef10330ad84c3c751dffe"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H17.espresso.hwx",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H17.espresso.hwx",
+      "bytes": 22495232,
+      "sha256": "ca5de5efa5eeae2a84d725915eb19ab8f272314f658adcd01e364a652d8c01e5"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H17.espresso.precompilation_info",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H17.espresso.precompilation_info",
+      "bytes": 7035,
+      "sha256": "20f332f29b8df94c9a4cf9c09a7b4ebeb4e96c2ff64ef10330ad84c3c751dffe"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H18.espresso.hwx",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H18.espresso.hwx",
+      "bytes": 22609920,
+      "sha256": "378d8325c8772614cc35ba3a941305efd72b5402a71d1d5228dea960f75d5167"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.H18.espresso.precompilation_info",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.H18.espresso.precompilation_info",
+      "bytes": 7035,
+      "sha256": "20f332f29b8df94c9a4cf9c09a7b4ebeb4e96c2ff64ef10330ad84c3c751dffe"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+      "bytes": 3852,
+      "sha256": "25477cc49c18bcfc438e13ec3d8c74b1e8e5a1d7e4c316210a6b1be9e0cf5ad0"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.espresso.shape",
+      "path": "frc/Networks/synthesis_net_GridNet_pyrlite.espresso.shape",
+      "bytes": 672,
+      "sha256": "496ced13c7f50664e388ee866f26e81d307e37275d17efc0809257ca4422442c"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_decoder.espresso.net",
+      "path": "frc/NetworksOrig/flow_adaptation_decoder.espresso.net",
+      "bytes": 1835,
+      "sha256": "1b2f4905b8b3eac1dc20d227a5e00e06f69a9cbdcccd42542c4337c69280b3a5"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_decoder.espresso.shape",
+      "path": "frc/NetworksOrig/flow_adaptation_decoder.espresso.shape",
+      "bytes": 233,
+      "sha256": "2f47e1d606222b45c49be3cb2a7b18ec82d55ad87caa934bfdc846b5282cb3ce"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_decoder.espresso.weights",
+      "path": "frc/NetworksOrig/flow_adaptation_decoder.espresso.weights",
+      "bytes": 676992,
+      "sha256": "4c0ee58b2aa7cfd8cccb8dbcde8fa93146797540c95ef3e158eb855b42ef3a80"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_feature_extractor.espresso.net",
+      "path": "frc/NetworksOrig/flow_adaptation_feature_extractor.espresso.net",
+      "bytes": 1363,
+      "sha256": "05c5d5fc8d0866704825cd78bf8136cc82c8dc69f66dde97fd334e1f8f5a24b7"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_feature_extractor.espresso.shape",
+      "path": "frc/NetworksOrig/flow_adaptation_feature_extractor.espresso.shape",
+      "bytes": 209,
+      "sha256": "197dbe13c1751826eaa0f1becf7d66113ee35ff2b4217697eed905d1bb05615c"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_feature_extractor.espresso.weights",
+      "path": "frc/NetworksOrig/flow_adaptation_feature_extractor.espresso.weights",
+      "bytes": 52416,
+      "sha256": "e9858bb28a767605b02e6044cc47cb6680d7746847c51c7f51f39d6c5218ec0d"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+      "bytes": 1432,
+      "sha256": "b4155087cdbe8c8d581acad29bf61fc55c47075b3c0d08582e6437a419d61249"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.shape",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.shape",
+      "bytes": 216,
+      "sha256": "a4b1475396efb72585cbe24f44db514f197e3af3217d229c5c6f31de78429fa5"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.weights",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.weights",
+      "bytes": 895104,
+      "sha256": "d0eaa17417ae3a18a244f065457711ee50ac3c49a682c97449a6a6d48185407e"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+      "bytes": 1462,
+      "sha256": "b655d7edc8c6d5ff32b4295cb2934281a81cae258891ecfb2f5654803f866558"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.shape",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.shape",
+      "bytes": 221,
+      "sha256": "d9813e36836ab12ac2668c0e099ff30222d2cad34d40eff7b32d1235123e76ea"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.weights",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.weights",
+      "bytes": 931968,
+      "sha256": "a3940f7284ab57d56e7ca3e8cfab45c92115f3034f3efe48b63964ca86509747"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+      "bytes": 1968,
+      "sha256": "0e5e4a599bd2b0bd6e79c35c9bf69e46f5b83b3dba72fcb65c798f047d9ea532"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.shape",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.shape",
+      "bytes": 238,
+      "sha256": "8903ae913ec33f97370e63ef9420f47e8febe3955bab19c3ffa1e85e27d1bed8"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.weights",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.weights",
+      "bytes": 1005696,
+      "sha256": "a8c9df0121f64842e3d6ff47c31a76e0ac12dde17ac00216e682d216c036928b"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+      "bytes": 1963,
+      "sha256": "ad0b671eb9d8ba6f83e3bc534529f17a836f8da62ae4eb2c7242e6bd97b0a7a5"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.shape",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.shape",
+      "bytes": 230,
+      "sha256": "0ccf08878ccb0dfc076ae7dc419998aa4baa8c9b344e4a54f9671bf9fa951687"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.weights",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.weights",
+      "bytes": 1079424,
+      "sha256": "cdb0474f3fe6a8536c5ca51ae04d5d25fc12541b806ff69cfc6b9d0d8dff66bd"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+      "bytes": 1929,
+      "sha256": "b6e1187d1dafd047332ff10187de06f532983745f439bcbb6d207e3d14b1a377"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.shape",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.shape",
+      "bytes": 240,
+      "sha256": "ca58768f7de7fb804cbaa59072a0800764bd2fec26138d705c116ae59f8e15a4"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.weights",
+      "path": "frc/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.weights",
+      "bytes": 1153152,
+      "sha256": "ff504880486351227ca745e72a45d8bfce9ca4dd404603ed386164c73ec92b74"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+      "path": "frc/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+      "bytes": 1893,
+      "sha256": "0a54ab337464dca05d46fbdf954a2eeb37d4ec9d227456b33dab5e58e841e9aa"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.shape",
+      "path": "frc/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.shape",
+      "bytes": 388,
+      "sha256": "0c9319bbea4ba9cbcdc0d5bc88b42967bc920cecd899dbea75da966d2ba35708"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.weights",
+      "path": "frc/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.weights",
+      "bytes": 939712,
+      "sha256": "94968d11f1d6706626cf7123197f28974367f6e8eb05a7f2392bd2ee70976070"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/default.metallib",
+      "path": "frc/default.metallib",
+      "bytes": 668300,
+      "sha256": "1d5ce7fa6c25551518176681cad0543ddf0d5c0e6ce71ff4a51a8bf752e4db4b"
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/version.plist",
+      "path": "frc/version.plist",
+      "bytes": 453,
+      "sha256": "52180474aea0a393ea9c7b0ced12f79fd74c45da7e58ace17b327ab8c81eb657"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "985ca607031e41712071b97836acd74b909dc41c9f62fcbd56abb9bb0de9ec8d"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/coremldata.bin",
+      "bytes": 345,
+      "sha256": "5159b824b13f4c7b68f113fb4d80c17db19bf7c59e1cf50e917705de95ff2d19"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/metadata.json",
+      "bytes": 2097,
+      "sha256": "46921b2eeacb808f3a71cf496baf7b8398d3336cfc87758716e7daa737d14c7a"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/model.mil",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/model.mil",
+      "bytes": 38414,
+      "sha256": "6b5e609a9698300353a59ded4632749fd2284a82054795613b0a28710593b04a"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1120x2112.mlmodelc/weights/weight.bin",
+      "bytes": 54020,
+      "sha256": "088034edd0537eb21a5c4be78f1ac7f1c85fd235196fd596a45d08ae4217b6b9"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "d77e562895e9668abd67b48fa5a2f02919b703871b2d5f9b8ab0710ef68d1e8e"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/coremldata.bin",
+      "bytes": 345,
+      "sha256": "30221ae219376946fbfa262d42e8377f2c91150bf818c2aa420b350a15f8da30"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/metadata.json",
+      "bytes": 2097,
+      "sha256": "e5f0b62a834460387cfad28bef13bb48cbff7a467b88589605cc6fbb3b072208"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/model.mil",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/model.mil",
+      "bytes": 38414,
+      "sha256": "e146b1c22394a88e68190aa2f199d893384e9b0863ea4fb5544879b52d5d6c79"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x1512x2112.mlmodelc/weights/weight.bin",
+      "bytes": 54020,
+      "sha256": "088034edd0537eb21a5c4be78f1ac7f1c85fd235196fd596a45d08ae4217b6b9"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "3a5084dd43591c19b213056f4aec00b63a6e1b495c7bf71b24496816c3766d59"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/coremldata.bin",
+      "bytes": 345,
+      "sha256": "38a6e4a673cecb171f3a5c634d47b255fb4da9be980d9d0862c5c0910348655c"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/metadata.json",
+      "bytes": 2097,
+      "sha256": "521da5f83f74fc08c360f577265244913c2b3664acb9236b06a7edf6966e3ecf"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/model.mil",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/model.mil",
+      "bytes": 38414,
+      "sha256": "9d65de8ac122785905577d555259333a503aec2b606b5c4d48a64c347b4625f5"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1120.mlmodelc/weights/weight.bin",
+      "bytes": 54020,
+      "sha256": "088034edd0537eb21a5c4be78f1ac7f1c85fd235196fd596a45d08ae4217b6b9"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "4c3e96508785926c7f3ed439657bf8adce7bf8dfdc1ac964161790b656aba136"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/coremldata.bin",
+      "bytes": 345,
+      "sha256": "680871b3f9388f95ef90590d52f884fba93133c2b6d9d5220d123b1dc3fa59dd"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/metadata.json",
+      "bytes": 2097,
+      "sha256": "45e5dfa7101b82299bae3c4665e59e6317d78d92927699243ed89e3e1fb4f638"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/model.mil",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/model.mil",
+      "bytes": 38414,
+      "sha256": "6b05a9faf44b86e0755c91ae9ff8814bc15a456af388544a4d9a0857f854e7d6"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDliteV1_2Fusion_2x4x2112x1512.mlmodelc/weights/weight.bin",
+      "bytes": 54020,
+      "sha256": "088034edd0537eb21a5c4be78f1ac7f1c85fd235196fd596a45d08ae4217b6b9"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "c72d8992eff7ffda6e1f5c67254755c0ad6ddbc73ced719b57df5601d95116b2"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/coremldata.bin",
+      "bytes": 343,
+      "sha256": "64a2eeed5b792afb979945e711e88de92a3833d9da542a7c77f8da2894956398"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/metadata.json",
+      "bytes": 2227,
+      "sha256": "87784bd7a07b1ca46b7b58d97ccd4114c6fcd4543705aad140c4419c33e8125d"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/model.mil",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/model.mil",
+      "bytes": 64914,
+      "sha256": "ad2b3d262cacdbfe7ec84bd3996249ecb46d7f17791ec753f5ee88063bbebdae"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1120x2112.mlmodelc/weights/weight.bin",
+      "bytes": 932288,
+      "sha256": "56576accb4fde38094c2b28ad278f05aeff3bb4b2a4b737ffdb221f982f44b37"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "46289cc9dcb4dd66b3d8b484ee0643ed4887b97f84a18d8bb6ee4632857c98b1"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/coremldata.bin",
+      "bytes": 343,
+      "sha256": "6ac7dd2c41b9a1163ef70c5ab4df49a7c124f8e3f9206210592f94136dd43e23"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/metadata.json",
+      "bytes": 2227,
+      "sha256": "fb5a6c63a94cdb12e8718574c6dda7551edb9b26ce5bfa57fc6501fe9536690d"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/model.mil",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/model.mil",
+      "bytes": 64914,
+      "sha256": "93e027df0f9ec04d6cd2d06c0136bd577be17fb605081dc2c87a43d6ddb568a7"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x1512x2112.mlmodelc/weights/weight.bin",
+      "bytes": 932288,
+      "sha256": "56576accb4fde38094c2b28ad278f05aeff3bb4b2a4b737ffdb221f982f44b37"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "454eba4c2a03a60854ae1012434f65c562a29bda301ae6101985e859c19dfcb6"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/coremldata.bin",
+      "bytes": 343,
+      "sha256": "8f582e9d3fefd4166db74c33e6d024b82993584adf7b862c4614e812b5f100ce"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/metadata.json",
+      "bytes": 2227,
+      "sha256": "574cdf5f288a0babffcb3394770b2c303257e595c63f887be5241697c3ce5718"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/model.mil",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/model.mil",
+      "bytes": 64914,
+      "sha256": "81e1bf56ab724f965402e4ef24e4439782f1dc9f7527163b84599cfb9af06a85"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1120.mlmodelc/weights/weight.bin",
+      "bytes": 932288,
+      "sha256": "56576accb4fde38094c2b28ad278f05aeff3bb4b2a4b737ffdb221f982f44b37"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/analytics/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/analytics/coremldata.bin",
+      "bytes": 243,
+      "sha256": "74bf75637e250469f8794f017c450f9174a8135bd80933caf949debc39683a93"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/coremldata.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/coremldata.bin",
+      "bytes": 343,
+      "sha256": "eeb2999d8673b4f6252b919e911a8ca4e265101499ed714951e15a061f5a880d"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/metadata.json",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/metadata.json",
+      "bytes": 2227,
+      "sha256": "ee1fa8f0b07ca0d6b9041d7ab860744f88b7b3686f1ac0c5a2b479337ec54f55"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/model.mil",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/model.mil",
+      "bytes": 64914,
+      "sha256": "9b6a56c90f6ffa1dbfd9825fe5c19eb0f2f7d785a83c70e5ba1aa22661578315"
+    },
+    {
+      "source": "/Applications/Compressor Creator Studio.app/Contents/Extensions/AppleProResRAWProcessor.appex/Contents/Frameworks/ProResRAWConversionVDD.framework/Versions/A/PlugIns/AppleRawConversionVDD.prrplugin/Contents/Resources/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/weights/weight.bin",
+      "path": "prores-raw/VDDv2_DenoiseFP32_1x4x2112x1512.mlmodelc/weights/weight.bin",
+      "bytes": 932288,
+      "sha256": "56576accb4fde38094c2b28ad278f05aeff3bb4b2a4b737ffdb221f982f44b37"
+    }
+  ]
+}

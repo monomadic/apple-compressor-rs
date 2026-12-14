@@ -1,0 +1,7 @@
+.DS_Store
+/wan22-mlx/
+/models/*
+!/models/apple-compressor/
+/models/apple-compressor/*
+!/models/apple-compressor/README.md
+!/models/apple-compressor/manifest.json
