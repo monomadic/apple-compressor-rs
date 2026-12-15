@@ -2,7 +2,9 @@
 
 Research into Apple Compressor's machine-learning frame interpolation and the macOS frameworks and model assets behind it.
 
-This repository currently contains research notes, inspection evidence, and a model inventory. There is no Rust crate, command-line tool, or standalone inference implementation yet; there is nothing to build or run here.
+This repository currently contains research notes, inspection evidence, comparison tools, and a model inventory. There is no Rust crate or standalone interpolation implementation yet.
+
+The repository now includes a Python [movie comparison tool](tools/compare_movies.py). It analyzes existing renders using FFmpeg/ffprobe; it does not implement interpolation. See the [first runtime experiment](evidence/2026-12-15-midpoint/REPORT.md) for reproduction commands and results.
 
 ## What the research establishes
 
@@ -13,7 +15,9 @@ The [October 2, 2026 inspection](topics/models/compressor-ml.md) examined Compre
 - The system FRC resources contain optical-flow, adaptation, and frame-synthesis assets.
 - Compressor includes eight compiled Core ML bundles for ProRes RAW denoising and fusion. These are separate from frame interpolation.
 
-These findings describe the inspected installation. They do not prove runtime model selection, identical Compressor and VideoToolbox output, a recovered full model architecture, or general-purpose ML upscaling. No Compressor runtime job was traced in this research.
+These findings describe the inspected installation. They do not prove runtime model selection, identical Compressor and VideoToolbox output, a recovered full model architecture, or general-purpose ML upscaling. No Compressor runtime job was traced in that October survey.
+
+The subsequent [December 15 runtime experiment](evidence/2026-12-15-midpoint/REPORT.md) observed Compressor using FRC optical flow and synthesis, while the tested VideoToolbox revision-1 path used VE implementations inside DeepVideoProcessingCore. Outputs differed beyond repeat variation. Exact model selection and the cause of the pixel differences remain unresolved; the October static dependency survey alone does not establish a shared active implementation.
 
 ## Repository map
 
@@ -69,4 +73,4 @@ The unrelated Wan/MLX video-generation experiment has moved to `~/src/wan22-mlx`
 
 ## Continuing the work
 
-The next research steps are runtime tracing of a controlled interpolation job, identification of the selected model variants, and matched comparisons with VideoToolbox output. Standalone inference and a Rust interface remain future implementation work. Record new findings with the inspected software versions, commands, and evidence, and distinguish observations from hypotheses.
+The next research steps are capturing Compressor's frame-buffer formats and synthesis phases, explaining the source-aligned pixel differences, and identifying the selected model variants. Initial runtime traces and movie comparisons are recorded in the December report. Standalone inference and a Rust interface remain future implementation work. Record new findings with the inspected software versions, commands, and evidence, and distinguish observations from hypotheses.

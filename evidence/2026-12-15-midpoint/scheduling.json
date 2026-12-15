@@ -1,0 +1,1607 @@
+{
+  "scope": "Diagnostic sampled RGB16 comparisons of first six frames; linear mixtures are not optical-flow predictions and fitted phases do not prove runtime interpolation parameters.",
+  "decode": "Same fixed limited Rec.709 to RGB48 conversion as compare_movies.py",
+  "sampling": "Every seventeenth interleaved RGB component; 40,659 components per 640x360 frame",
+  "rows": [
+    {
+      "compressor_frame": 0,
+      "movie_timestamp": "0/48",
+      "nearest_source_tests": [
+        {
+          "reference": "input",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 2433457.25170319
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 45270845.93573379
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 86479457.45898817
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 98576979.43562311
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 100211064.27912639
+            }
+          ],
+          "best_frame": 0
+        },
+        {
+          "reference": "compressor_identity",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 2432778.7044442804
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 45269682.596251756
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 86474591.50544775
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 98572874.65714848
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 100211226.66344474
+            }
+          ],
+          "best_frame": 0
+        },
+        {
+          "reference": "vt_2x",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 2431352.2463169284
+            },
+            {
+              "frame": 1,
+              "source_position": 0.5,
+              "mse_16bit": 20511434.84967658
+            },
+            {
+              "frame": 2,
+              "source_position": 1.0,
+              "mse_16bit": 45158765.53906884
+            },
+            {
+              "frame": 3,
+              "source_position": 1.5,
+              "mse_16bit": 63636939.956295036
+            },
+            {
+              "frame": 4,
+              "source_position": 2.0,
+              "mse_16bit": 86337355.8936275
+            },
+            {
+              "frame": 5,
+              "source_position": 2.5,
+              "mse_16bit": 96738499.56408176
+            },
+            {
+              "frame": 6,
+              "source_position": 3.0,
+              "mse_16bit": 98466683.93979193
+            },
+            {
+              "frame": 7,
+              "source_position": 3.5,
+              "mse_16bit": 98002730.40239553
+            },
+            {
+              "frame": 8,
+              "source_position": 4.0,
+              "mse_16bit": 100091856.34432721
+            },
+            {
+              "frame": 9,
+              "source_position": 4.5,
+              "mse_16bit": 98727160.12892595
+            }
+          ],
+          "best_frame": 0
+        }
+      ],
+      "linear_blend_fits": [
+        {
+          "reference": "input",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.009070520558548616,
+          "weight_next": 0.009070520558548616,
+          "mse_16bit": 2429867.715765643,
+          "psnr_db": 32.47363976679849
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.0211791970696633,
+          "weight_next": 0.021179197069663397,
+          "mse_16bit": 45251543.86253154,
+          "psnr_db": 19.77313206761864
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.009035792533216295,
+          "weight_next": 0.009035792533216295,
+          "mse_16bit": 2429216.8944547395,
+          "psnr_db": 32.474803146852125
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.0211737801926835,
+          "weight_next": 0.02117378019268352,
+          "mse_16bit": 45250392.34698269,
+          "psnr_db": 19.773242583894792
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.004001638637784375,
+          "weight_next": 0.00800327727556875,
+          "mse_16bit": 2430175.3344779634,
+          "psnr_db": 32.47308998932497
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 0.5,
+          "weight_next": 0,
+          "mse_16bit": 20511434.84967658,
+          "psnr_db": 23.209505656165128
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 1.0,
+          "weight_next": 0,
+          "mse_16bit": 45158765.53906884,
+          "psnr_db": 19.782045459980772
+        }
+      ]
+    },
+    {
+      "compressor_frame": 1,
+      "movie_timestamp": "1/48",
+      "nearest_source_tests": [
+        {
+          "reference": "input",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 21457891.086303156
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 23670667.079465803
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 65912594.510292925
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 97927515.19422515
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 99412352.0127893
+            }
+          ],
+          "best_frame": 0
+        },
+        {
+          "reference": "compressor_identity",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 21456903.04087656
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 23669395.977421973
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 65909789.6409405
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 97922809.27253498
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 99412634.18146044
+            }
+          ],
+          "best_frame": 0
+        },
+        {
+          "reference": "vt_2x",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 21377473.50638235
+            },
+            {
+              "frame": 1,
+              "source_position": 0.5,
+              "mse_16bit": 3769276.005066529
+            },
+            {
+              "frame": 2,
+              "source_position": 1.0,
+              "mse_16bit": 23573403.001155954
+            },
+            {
+              "frame": 3,
+              "source_position": 1.5,
+              "mse_16bit": 42687034.9749379
+            },
+            {
+              "frame": 4,
+              "source_position": 2.0,
+              "mse_16bit": 65788744.4456086
+            },
+            {
+              "frame": 5,
+              "source_position": 2.5,
+              "mse_16bit": 88454959.42750682
+            },
+            {
+              "frame": 6,
+              "source_position": 3.0,
+              "mse_16bit": 97806938.50495586
+            },
+            {
+              "frame": 7,
+              "source_position": 3.5,
+              "mse_16bit": 97276827.77564622
+            },
+            {
+              "frame": 8,
+              "source_position": 4.0,
+              "mse_16bit": 99293332.10007624
+            },
+            {
+              "frame": 9,
+              "source_position": 4.5,
+              "mse_16bit": 98016524.42044812
+            }
+          ],
+          "best_frame": 1
+        }
+      ],
+      "linear_blend_fits": [
+        {
+          "reference": "input",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.47464091533551284,
+          "weight_next": 0.4746409153355128,
+          "mse_16bit": 11629006.681695685,
+          "psnr_db": 25.67403987478062
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.0091726495482682,
+          "weight_next": 0.009172649548268175,
+          "mse_16bit": 23667046.529230814,
+          "psnr_db": 22.588025429300348
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.4746420786184638,
+          "weight_next": 0.4746420786184638,
+          "mse_16bit": 11628776.927070946,
+          "psnr_db": 25.67412567931591
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.0091408146139218,
+          "weight_next": 0.009140814613921796,
+          "mse_16bit": 23665800.878530763,
+          "psnr_db": 22.588254014418364
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.48957787289428945,
+          "weight_next": 0.9791557457885789,
+          "mse_16bit": 3761292.7330578384,
+          "psnr_db": 30.57609472617979
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 0.5,
+          "weight_next": 0,
+          "mse_16bit": 3769276.005066529,
+          "psnr_db": 30.56688667722545
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 1.0,
+          "weight_next": 0,
+          "mse_16bit": 23573403.001155954,
+          "psnr_db": 22.60524326747992
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 1.5,
+          "weight_next": 0,
+          "mse_16bit": 42687034.9749379,
+          "psnr_db": 20.026506176069347
+        }
+      ]
+    },
+    {
+      "compressor_frame": 2,
+      "movie_timestamp": "2/48",
+      "nearest_source_tests": [
+        {
+          "reference": "input",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 44193440.211269334
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 2461644.8480779165
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 44565331.363929264
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 91283266.95068742
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 98829399.0647581
+            }
+          ],
+          "best_frame": 1
+        },
+        {
+          "reference": "compressor_identity",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 44191774.81760496
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 2461444.360756536
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 44562208.36181411
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 91279598.48609164
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 98828810.48928897
+            }
+          ],
+          "best_frame": 1
+        },
+        {
+          "reference": "vt_2x",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 44098048.19911951
+            },
+            {
+              "frame": 1,
+              "source_position": 0.5,
+              "mse_16bit": 19730786.55264517
+            },
+            {
+              "frame": 2,
+              "source_position": 1.0,
+              "mse_16bit": 2458100.4548562435
+            },
+            {
+              "frame": 3,
+              "source_position": 1.5,
+              "mse_16bit": 20306817.929166973
+            },
+            {
+              "frame": 4,
+              "source_position": 2.0,
+              "mse_16bit": 44452379.404756635
+            },
+            {
+              "frame": 5,
+              "source_position": 2.5,
+              "mse_16bit": 67048611.251654
+            },
+            {
+              "frame": 6,
+              "source_position": 3.0,
+              "mse_16bit": 91127703.2828894
+            },
+            {
+              "frame": 7,
+              "source_position": 3.5,
+              "mse_16bit": 96571360.50468531
+            },
+            {
+              "frame": 8,
+              "source_position": 4.0,
+              "mse_16bit": 98708588.76979266
+            },
+            {
+              "frame": 9,
+              "source_position": 4.5,
+              "mse_16bit": 97505784.22590324
+            }
+          ],
+          "best_frame": 2
+        }
+      ],
+      "linear_blend_fits": [
+        {
+          "reference": "input",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.9782590443344706,
+          "weight_next": 0.9782590443344706,
+          "mse_16bit": 2441022.830981102,
+          "psnr_db": 32.45374766121201
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.0107789309409128,
+          "weight_next": 0.010778930940912805,
+          "mse_16bit": 2456645.2354719113,
+          "psnr_db": 32.42604163057415
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.0332969013454107,
+          "weight_next": 0.03329690134541088,
+          "mse_16bit": 44509840.61296593,
+          "psnr_db": 19.84490568427337
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.9782814993310454,
+          "weight_next": 0.9782814993310454,
+          "mse_16bit": 2440866.608832763,
+          "psnr_db": 32.45402561268074
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.010763396612501,
+          "weight_next": 0.010763396612500848,
+          "mse_16bit": 2456459.6527177766,
+          "psnr_db": 32.426369722759965
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.0332050712430694,
+          "weight_next": 0.03320507124306944,
+          "mse_16bit": 44507034.767061055,
+          "psnr_db": 19.845179466831734
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            0,
+            1
+          ],
+          "estimated_source_position": 0.5,
+          "weight_next": 1,
+          "mse_16bit": 19730786.55264517,
+          "psnr_db": 23.378022091174003
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 0.9797541150416199,
+          "weight_next": 0.9595082300832397,
+          "mse_16bit": 2427284.8915207097,
+          "psnr_db": 32.47825854868048
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 1.0061478330329297,
+          "weight_next": 0.012295666065859103,
+          "mse_16bit": 2455333.99403449,
+          "psnr_db": 32.42836030867775
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 1.5,
+          "weight_next": 0,
+          "mse_16bit": 20306817.929166973,
+          "psnr_db": 23.25304732578383
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            4,
+            5
+          ],
+          "estimated_source_position": 2.002029256101758,
+          "weight_next": 0.004058512203515549,
+          "mse_16bit": 44452004.164608896,
+          "psnr_db": 19.850552611667013
+        }
+      ]
+    },
+    {
+      "compressor_frame": 3,
+      "movie_timestamp": "3/48",
+      "nearest_source_tests": [
+        {
+          "reference": "input",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 63958397.06266755
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 20779667.5913082
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 23618822.87923953
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 72393752.59861286
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 99164330.08300745
+            }
+          ],
+          "best_frame": 1
+        },
+        {
+          "reference": "compressor_identity",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 63955129.33707175
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 20778454.602498833
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 23614862.946949016
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 72390704.77102241
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 99164817.50650533
+            }
+          ],
+          "best_frame": 1
+        },
+        {
+          "reference": "vt_2x",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 63850462.37819425
+            },
+            {
+              "frame": 1,
+              "source_position": 0.5,
+              "mse_16bit": 40441185.704690225
+            },
+            {
+              "frame": 2,
+              "source_position": 1.0,
+              "mse_16bit": 20699119.31687941
+            },
+            {
+              "frame": 3,
+              "source_position": 1.5,
+              "mse_16bit": 3904676.8189822673
+            },
+            {
+              "frame": 4,
+              "source_position": 2.0,
+              "mse_16bit": 23516243.375857744
+            },
+            {
+              "frame": 5,
+              "source_position": 2.5,
+              "mse_16bit": 46842068.56607393
+            },
+            {
+              "frame": 6,
+              "source_position": 3.0,
+              "mse_16bit": 72262673.83447699
+            },
+            {
+              "frame": 7,
+              "source_position": 3.5,
+              "mse_16bit": 91592634.50962886
+            },
+            {
+              "frame": 8,
+              "source_position": 4.0,
+              "mse_16bit": 99033576.37723505
+            },
+            {
+              "frame": 9,
+              "source_position": 4.5,
+              "mse_16bit": 97760342.39371356
+            }
+          ],
+          "best_frame": 3
+        }
+      ],
+      "linear_blend_fits": [
+        {
+          "reference": "input",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.4670106183062235,
+          "weight_next": 0.4670106183062236,
+          "mse_16bit": 11394576.640308185,
+          "psnr_db": 25.762484137046393
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.0127479296593007,
+          "weight_next": 0.012747929659300829,
+          "mse_16bit": 23610689.101883166,
+          "psnr_db": 22.598379449423277
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.4670392018485956,
+          "weight_next": 0.4670392018485957,
+          "mse_16bit": 11393164.314646238,
+          "psnr_db": 25.76302246618014
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.0126372524501175,
+          "weight_next": 0.01263725245011729,
+          "mse_16bit": 23606871.456760373,
+          "psnr_db": 22.599081722981964
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.0,
+          "weight_next": 1,
+          "mse_16bit": 20699119.31687941,
+          "psnr_db": 23.169947395593805
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 1.4794484856971064,
+          "weight_next": 0.9588969713942127,
+          "mse_16bit": 3873761.904377781,
+          "psnr_db": 30.448136836596976
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 1.5,
+          "weight_next": 0,
+          "mse_16bit": 3904676.8189822673,
+          "psnr_db": 30.413615133737633
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            4,
+            5
+          ],
+          "estimated_source_position": 2.0,
+          "weight_next": 0,
+          "mse_16bit": 23516243.375857744,
+          "psnr_db": 22.615786613610865
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            5,
+            6
+          ],
+          "estimated_source_position": 2.5,
+          "weight_next": 0,
+          "mse_16bit": 46842068.56607393,
+          "psnr_db": 19.6231054207392
+        }
+      ]
+    },
+    {
+      "compressor_frame": 4,
+      "movie_timestamp": "4/48",
+      "nearest_source_tests": [
+        {
+          "reference": "input",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 85385772.74711625
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 43472612.87668167
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 2438152.455766251
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 51395629.40704395
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 93104789.05843724
+            }
+          ],
+          "best_frame": 2
+        },
+        {
+          "reference": "compressor_identity",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 85380477.87609139
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 43471038.65911606
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 2437069.32880789
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 51390610.75818392
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 93106560.35497676
+            }
+          ],
+          "best_frame": 2
+        },
+        {
+          "reference": "vt_2x",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 85262848.31139477
+            },
+            {
+              "frame": 1,
+              "source_position": 0.5,
+              "mse_16bit": 62411200.20912959
+            },
+            {
+              "frame": 2,
+              "source_position": 1.0,
+              "mse_16bit": 43375238.24228338
+            },
+            {
+              "frame": 3,
+              "source_position": 1.5,
+              "mse_16bit": 19774278.2696328
+            },
+            {
+              "frame": 4,
+              "source_position": 2.0,
+              "mse_16bit": 2434670.5718045207
+            },
+            {
+              "frame": 5,
+              "source_position": 2.5,
+              "mse_16bit": 24667479.033276767
+            },
+            {
+              "frame": 6,
+              "source_position": 3.0,
+              "mse_16bit": 51275914.85132443
+            },
+            {
+              "frame": 7,
+              "source_position": 3.5,
+              "mse_16bit": 71012603.15907916
+            },
+            {
+              "frame": 8,
+              "source_position": 4.0,
+              "mse_16bit": 92944446.1187437
+            },
+            {
+              "frame": 9,
+              "source_position": 4.5,
+              "mse_16bit": 98153074.09764136
+            }
+          ],
+          "best_frame": 4
+        }
+      ],
+      "linear_blend_fits": [
+        {
+          "reference": "input",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.97679726543245,
+          "weight_next": 0.97679726543245,
+          "mse_16bit": 2414985.8014047295,
+          "psnr_db": 32.50032025813446
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.0109243182837,
+          "weight_next": 0.010924318283700194,
+          "mse_16bit": 2432179.3300773622,
+          "psnr_db": 32.46951014235823
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 3.0325159948777007,
+          "weight_next": 0.03251599487770056,
+          "mse_16bit": 51348463.43590024,
+          "psnr_db": 19.2241915533808
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            1,
+            2
+          ],
+          "estimated_source_position": 1.976839797447915,
+          "weight_next": 0.9768397974479154,
+          "mse_16bit": 2413989.8633684213,
+          "psnr_db": 32.50211165419709
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.010861697900158,
+          "weight_next": 0.010861697900158089,
+          "mse_16bit": 2431165.715720385,
+          "psnr_db": 32.471320448327646
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 3.03240122248346,
+          "weight_next": 0.0324012224834601,
+          "mse_16bit": 51343781.03789139,
+          "psnr_db": 19.2245875987938
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 1.5,
+          "weight_next": 1,
+          "mse_16bit": 19774278.2696328,
+          "psnr_db": 23.368459661438912
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 1.981345133759883,
+          "weight_next": 0.9626902675197663,
+          "mse_16bit": 2408587.233303629,
+          "psnr_db": 32.51184227481523
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            4,
+            5
+          ],
+          "estimated_source_position": 2.0060174594378046,
+          "weight_next": 0.012034918875609315,
+          "mse_16bit": 2431370.967053839,
+          "psnr_db": 32.47095381038786
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            5,
+            6
+          ],
+          "estimated_source_position": 2.5,
+          "weight_next": 0,
+          "mse_16bit": 24667479.033276767,
+          "psnr_db": 22.40821839795136
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            6,
+            7
+          ],
+          "estimated_source_position": 3.0,
+          "weight_next": 0,
+          "mse_16bit": 51275914.85132443,
+          "psnr_db": 19.23033189853576
+        }
+      ]
+    },
+    {
+      "compressor_frame": 5,
+      "movie_timestamp": "5/48",
+      "nearest_source_tests": [
+        {
+          "reference": "input",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 97563825.40229715
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 66825642.69716422
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 24867272.277822867
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 25848816.01224821
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 69577628.10472466
+            }
+          ],
+          "best_frame": 2
+        },
+        {
+          "reference": "compressor_identity",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 97558182.89286505
+            },
+            {
+              "frame": 1,
+              "source_position": 1.0,
+              "mse_16bit": 66824106.7819179
+            },
+            {
+              "frame": 2,
+              "source_position": 2.0,
+              "mse_16bit": 24862194.009813324
+            },
+            {
+              "frame": 3,
+              "source_position": 3.0,
+              "mse_16bit": 25845187.42728547
+            },
+            {
+              "frame": 4,
+              "source_position": 4.0,
+              "mse_16bit": 69579005.15187289
+            }
+          ],
+          "best_frame": 2
+        },
+        {
+          "reference": "vt_2x",
+          "candidates": [
+            {
+              "frame": 0,
+              "source_position": 0.0,
+              "mse_16bit": 97452628.56223714
+            },
+            {
+              "frame": 1,
+              "source_position": 0.5,
+              "mse_16bit": 85640073.41852972
+            },
+            {
+              "frame": 2,
+              "source_position": 1.0,
+              "mse_16bit": 66714630.186969675
+            },
+            {
+              "frame": 3,
+              "source_position": 1.5,
+              "mse_16bit": 44140481.15069234
+            },
+            {
+              "frame": 4,
+              "source_position": 2.0,
+              "mse_16bit": 24775553.85459554
+            },
+            {
+              "frame": 5,
+              "source_position": 2.5,
+              "mse_16bit": 3200932.945350353
+            },
+            {
+              "frame": 6,
+              "source_position": 3.0,
+              "mse_16bit": 25742283.06650434
+            },
+            {
+              "frame": 7,
+              "source_position": 3.5,
+              "mse_16bit": 45996624.77035835
+            },
+            {
+              "frame": 8,
+              "source_position": 4.0,
+              "mse_16bit": 69450757.85511203
+            },
+            {
+              "frame": 9,
+              "source_position": 4.5,
+              "mse_16bit": 88882111.43336038
+            }
+          ],
+          "best_frame": 5
+        }
+      ],
+      "linear_blend_fits": [
+        {
+          "reference": "input",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.490194568818851,
+          "weight_next": 0.4901945688188511,
+          "mse_16bit": 12840476.02146629,
+          "psnr_db": 25.243654833565415
+        },
+        {
+          "reference": "input",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 3.009879355348066,
+          "weight_next": 0.009879355348065664,
+          "mse_16bit": 25844461.977391522,
+          "psnr_db": 22.20579111950841
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            2,
+            3
+          ],
+          "estimated_source_position": 2.490178039889283,
+          "weight_next": 0.4901780398892833,
+          "mse_16bit": 12838714.997975754,
+          "psnr_db": 25.244250493128884
+        },
+        {
+          "reference": "compressor_identity",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 3.0097827113656197,
+          "weight_next": 0.009782711365619501,
+          "mse_16bit": 25840918.514802467,
+          "psnr_db": 22.206386609465927
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            3,
+            4
+          ],
+          "estimated_source_position": 2.0,
+          "weight_next": 1,
+          "mse_16bit": 24775553.85459554,
+          "psnr_db": 22.3892323566255
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            4,
+            5
+          ],
+          "estimated_source_position": 2.486759599230377,
+          "weight_next": 0.9735191984607539,
+          "mse_16bit": 3184958.056728613,
+          "psnr_db": 31.29842890121692
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            5,
+            6
+          ],
+          "estimated_source_position": 2.5,
+          "weight_next": 0,
+          "mse_16bit": 3200932.945350353,
+          "psnr_db": 31.276700310962546
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            6,
+            7
+          ],
+          "estimated_source_position": 3.0,
+          "weight_next": 0,
+          "mse_16bit": 25742283.06650434,
+          "psnr_db": 22.22299545956126
+        },
+        {
+          "reference": "vt_2x",
+          "frame_pair": [
+            7,
+            8
+          ],
+          "estimated_source_position": 3.5,
+          "weight_next": 0,
+          "mse_16bit": 45996624.77035835,
+          "psnr_db": 19.702206431834682
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "All first six Compressor frames are nearest to the same-index VideoToolbox frame in the tested set.",
+    "Best linear fits against source-rate frames estimate source positions near 0, 0.5, 1, 1.5, 2, 2.5; these tests do not support a quarter-frame offset.",
+    "Large errors remain for even frames after allowing neighboring-frame mixtures; the difference is not explained by a simple time shift or frame blend in these samples."
+  ],
+  "inputs": {
+    "compressor": {
+      "path": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/compressor-2x-run1.mov.mov",
+      "file_sha256": "9533dde28c24d26b1c2251de47bdb9f3da7791620adc47702ae50dfe1b3fee22",
+      "stream": {
+        "codec_name": "prores",
+        "width": 640,
+        "height": 360,
+        "pix_fmt": "yuv422p10le",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "48/1",
+        "time_base": "1/48000"
+      },
+      "frames": 48,
+      "timestamps_seconds": [
+        "0",
+        "1/48",
+        "1/24",
+        "1/16",
+        "1/12",
+        "5/48",
+        "1/8",
+        "7/48",
+        "1/6",
+        "3/16",
+        "5/24",
+        "11/48",
+        "1/4",
+        "13/48",
+        "7/24",
+        "5/16",
+        "1/3",
+        "17/48",
+        "3/8",
+        "19/48",
+        "5/12",
+        "7/16",
+        "11/24",
+        "23/48",
+        "1/2",
+        "25/48",
+        "13/24",
+        "9/16",
+        "7/12",
+        "29/48",
+        "5/8",
+        "31/48",
+        "2/3",
+        "11/16",
+        "17/24",
+        "35/48",
+        "3/4",
+        "37/48",
+        "19/24",
+        "13/16",
+        "5/6",
+        "41/48",
+        "7/8",
+        "43/48",
+        "11/12",
+        "15/16",
+        "23/24",
+        "47/48"
+      ],
+      "exact_zero_based_cfr": true,
+      "frame_durations_checked": 48,
+      "assumed_missing_color_tags": []
+    },
+    "input": {
+      "path": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/input.mov",
+      "file_sha256": "b748f7b69486428f5550f006e5c76111c485c9b28134f98ef03abef55d3129b2",
+      "stream": {
+        "codec_name": "prores",
+        "width": 640,
+        "height": 360,
+        "pix_fmt": "yuv422p10le",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288"
+      },
+      "frames": 24,
+      "timestamps_seconds": [
+        "0",
+        "1/24",
+        "1/12",
+        "1/8",
+        "1/6",
+        "5/24",
+        "1/4",
+        "7/24",
+        "1/3",
+        "3/8",
+        "5/12",
+        "11/24",
+        "1/2",
+        "13/24",
+        "7/12",
+        "5/8",
+        "2/3",
+        "17/24",
+        "3/4",
+        "19/24",
+        "5/6",
+        "7/8",
+        "11/12",
+        "23/24"
+      ],
+      "exact_zero_based_cfr": true,
+      "frame_durations_checked": 24,
+      "assumed_missing_color_tags": []
+    },
+    "compressor_identity": {
+      "path": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/compressor-identity.mov",
+      "file_sha256": "c1db1f9276642f7cf9160bdaf8d92460ae87683b735451a2c7d1484b7ea9b9ce",
+      "stream": {
+        "codec_name": "prores",
+        "width": 640,
+        "height": 360,
+        "pix_fmt": "yuv422p10le",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/24000"
+      },
+      "frames": 24,
+      "timestamps_seconds": [
+        "0",
+        "1/24",
+        "1/12",
+        "1/8",
+        "1/6",
+        "5/24",
+        "1/4",
+        "7/24",
+        "1/3",
+        "3/8",
+        "5/12",
+        "11/24",
+        "1/2",
+        "13/24",
+        "7/12",
+        "5/8",
+        "2/3",
+        "17/24",
+        "3/4",
+        "19/24",
+        "5/6",
+        "7/8",
+        "11/12",
+        "23/24"
+      ],
+      "exact_zero_based_cfr": true,
+      "frame_durations_checked": 24,
+      "assumed_missing_color_tags": []
+    },
+    "vt_2x": {
+      "path": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/vt-2x-run1/output.mov",
+      "file_sha256": "52f2c13558d4e148f3824df760a92a693daf8b3ffcb6984953fe83e3d2e7dd3c",
+      "stream": {
+        "codec_name": "prores",
+        "width": 640,
+        "height": 360,
+        "pix_fmt": "yuv422p10le",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "48/1",
+        "time_base": "1/48"
+      },
+      "frames": 48,
+      "timestamps_seconds": [
+        "0",
+        "1/48",
+        "1/24",
+        "1/16",
+        "1/12",
+        "5/48",
+        "1/8",
+        "7/48",
+        "1/6",
+        "3/16",
+        "5/24",
+        "11/48",
+        "1/4",
+        "13/48",
+        "7/24",
+        "5/16",
+        "1/3",
+        "17/48",
+        "3/8",
+        "19/48",
+        "5/12",
+        "7/16",
+        "11/24",
+        "23/48",
+        "1/2",
+        "25/48",
+        "13/24",
+        "9/16",
+        "7/12",
+        "29/48",
+        "5/8",
+        "31/48",
+        "2/3",
+        "11/16",
+        "17/24",
+        "35/48",
+        "3/4",
+        "37/48",
+        "19/24",
+        "13/16",
+        "5/6",
+        "41/48",
+        "7/8",
+        "43/48",
+        "11/12",
+        "15/16",
+        "23/24",
+        "47/48"
+      ],
+      "exact_zero_based_cfr": true,
+      "frame_durations_checked": 48,
+      "assumed_missing_color_tags": []
+    }
+  }
+}

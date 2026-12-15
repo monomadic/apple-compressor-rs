@@ -5,3 +5,5 @@
 /models/apple-compressor/*
 !/models/apple-compressor/README.md
 !/models/apple-compressor/manifest.json
+/research/local/
+__pycache__/

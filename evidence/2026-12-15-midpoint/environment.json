@@ -1,0 +1,150 @@
+{
+  "inspection_date": "2026-12-15",
+  "timezone": "Asia/Manila",
+  "os": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71\n",
+  "compressor_version": "5.0",
+  "compressor_build": "445222",
+  "ffmpeg_version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "files": [
+    {
+      "path": "research/local/2026-12-15-midpoint/input.mov",
+      "bytes": 1464296,
+      "sha256": "b748f7b69486428f5550f006e5c76111c485c9b28134f98ef03abef55d3129b2"
+    },
+    {
+      "path": "research/local/2026-12-15-midpoint/trace-input.mov",
+      "bytes": 29271495,
+      "sha256": "8be579811917209ec29873dc760b1072d15fa72faaeb7cdb84f18c3e2a501e02"
+    },
+    {
+      "path": "/Users/nom/.local/bin/interpolate-resolve",
+      "bytes": 911552,
+      "sha256": "63afbf33333f10a067648e94690a4ad4c0dbd4ab49d13afa7f1768313adc4da7"
+    },
+    {
+      "path": "/Applications/Compressor Creator Studio.app/Contents/MacOS/Compressor",
+      "bytes": 6324672,
+      "sha256": "c542890dc2966319280a37e58309ceabe44e5dc51cb702e7ff0f638cd736db8e"
+    },
+    {
+      "path": "/Applications/Compressor Creator Studio.app/Contents/Helpers/CompressorHelper.app/Contents/XPCServices/TranscoderService.xpc/Contents/MacOS/TranscoderService",
+      "bytes": 227728,
+      "sha256": "361cdb8d9f8726239632364c4a7f1506690b08f5e7dc24d2e7d6cbd6b16f4828"
+    }
+  ],
+  "vt_runs": {
+    "vt-2x-run1": {
+      "audio": false,
+      "audio_mode": "none",
+      "audio_streams": 0,
+      "audit_exr": true,
+      "container": "mov",
+      "encoder": "prores",
+      "factor": 2,
+      "half_rounding": "rtz",
+      "hardware_encoder_required": false,
+      "height": 360,
+      "matrix": "auto",
+      "native": {
+        "native_seconds": 8.229887008666992,
+        "output_frames": 48,
+        "session_reused": false,
+        "session_setup_seconds": 7.482769966125488,
+        "source_frames": 24,
+        "vt_process_seconds": 0.43811988830566406
+      },
+      "output_file": "output.mov",
+      "output_fps": "48/1",
+      "output_fps_throughput": 5.7984704744570665,
+      "output_frames": 48,
+      "slow_motion": false,
+      "slow_motion_fps": "24/1",
+      "source": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/input.mov",
+      "source_fps": "24/1",
+      "source_frames": 24,
+      "tail": "hold last source frame",
+      "target_fps": null,
+      "timing_scope": "native decode + VT interpolation + selected encode + optional remux; excludes ffprobe",
+      "video_bitrate_target": null,
+      "wall_seconds": 8.278045083,
+      "width": 640
+    },
+    "vt-2x-run2": {
+      "audio": false,
+      "audio_mode": "none",
+      "audio_streams": 0,
+      "audit_exr": true,
+      "container": "mov",
+      "encoder": "prores",
+      "factor": 2,
+      "half_rounding": "rtz",
+      "hardware_encoder_required": false,
+      "height": 360,
+      "matrix": "auto",
+      "native": {
+        "native_seconds": 1.0263160467147827,
+        "output_frames": 48,
+        "session_reused": false,
+        "session_setup_seconds": 0.3581730127334595,
+        "source_frames": 24,
+        "vt_process_seconds": 0.46922969818115234
+      },
+      "output_file": "output.mov",
+      "output_fps": "48/1",
+      "output_fps_throughput": 44.73709613544523,
+      "output_frames": 48,
+      "slow_motion": false,
+      "slow_motion_fps": "24/1",
+      "source": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/input.mov",
+      "source_fps": "24/1",
+      "source_frames": 24,
+      "tail": "hold last source frame",
+      "target_fps": null,
+      "timing_scope": "native decode + VT interpolation + selected encode + optional remux; excludes ffprobe",
+      "video_bitrate_target": null,
+      "wall_seconds": 1.072935084,
+      "width": 640
+    },
+    "vt-identity": {
+      "audio": false,
+      "audio_mode": "none",
+      "audio_streams": 0,
+      "audit_exr": true,
+      "container": "mov",
+      "encoder": "prores",
+      "factor": null,
+      "half_rounding": "rtz",
+      "hardware_encoder_required": false,
+      "height": 360,
+      "matrix": "auto",
+      "native": {
+        "native_seconds": 0.5958449840545654,
+        "output_frames": 24,
+        "session_reused": false,
+        "session_setup_seconds": 0.342771053314209,
+        "source_frames": 24,
+        "vt_process_seconds": 0
+      },
+      "output_file": "output.mov",
+      "output_fps": "24/1",
+      "output_fps_throughput": 37.64219492052646,
+      "output_frames": 24,
+      "slow_motion": false,
+      "slow_motion_fps": "24/1",
+      "source": "/Users/nom/src/apple-compressor-rs/research/local/2026-12-15-midpoint/input.mov",
+      "source_fps": "24/1",
+      "source_frames": 24,
+      "tail": "hold last source frame",
+      "target_fps": "24",
+      "timing_scope": "native decode + VT interpolation + selected encode + optional remux; excludes ffprobe",
+      "video_bitrate_target": null,
+      "wall_seconds": 0.637582374,
+      "width": 640
+    }
+  },
+  "scope": "Installed runner identity recorded; not assumed identical to current source checkout. Timings include audit exports and cold setup; not a comparative speed benchmark.",
+  "hardware": {
+    "chip": "Apple M4 Pro",
+    "memory_bytes": 51539607552
+  }
+}

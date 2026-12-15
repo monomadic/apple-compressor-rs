@@ -1,0 +1,134 @@
+[
+  {
+    "local_path": "research/local/2026-12-15-midpoint/transcoder-sample.txt",
+    "sha256": "44214fe61cf391a51db2cb8d8354c3f6fb07a19cb49f31e8ef1833a5fe1e096e",
+    "lines": 27703,
+    "sample_header": [
+      "Analysis of sampling TranscoderService (pid 88130) every 1 millisecond",
+      "Process:         TranscoderService [88130]",
+      "Path:            /Applications/Compressor Creator Studio.app/Contents/Helpers/CompressorHelper.app/Contents/XPCServices/TranscoderService.xpc/Contents/MacOS/TranscoderService",
+      "Load Address:    0x104960000",
+      "Identifier:      com.apple.compressor.TranscoderService",
+      "Version:         5.0 (5.0)",
+      "Build Info:      Compressor-44000005225000000~3 (3E222)",
+      "Code Type:       ARM64",
+      "Platform:        macOS",
+      "Parent Process:  launchd [1]",
+      "Target Type:     live task",
+      "",
+      "Date/Time:       2026-12-15 15:04:52.638 +0800",
+      "Launch Time:     2026-12-15 15:00:55.815 +0800",
+      "OS Version:      macOS 26.5 (25F71)",
+      "Report Version:  7",
+      "Analysis Tool:   /usr/bin/sample",
+      ""
+    ],
+    "selected_stack_lines": [
+      {
+        "line": 450,
+        "text": "    +       !   : | 3014 RetimeJob::RenderCallback(HGRenderer*)  (in HeliumSenso) + 2040  [0x1065e1064]"
+      },
+      {
+        "line": 451,
+        "text": "    +       !   : | + 1898 SOOpticalFlowRetime::RetimeFrameWithFRC(std::shared_ptr<HGComputeDevice const>, int, int, HGBitmap*, HGBitmap*, SOColorSpace, SOColorSpace, std::vector<float> const&, bool, bool)  (in HeliumSenso) + 1040  [0x10669dde4]"
+      },
+      {
+        "line": 455,
+        "text": "    +       !   : | + !   : | 1884 HFOpticalFlowAnalyzerFRC::EstimateFlowForFramePair(__CVBuffer*, __CVBuffer*, __CVBuffer*, __CVBuffer*)  (in HeliumSenso) + 116  [0x106627b84]"
+      },
+      {
+        "line": 456,
+        "text": "    +       !   : | + !   : |   1765 -[FRCOpticalFlowEstimator opticalFlowsFrom:to:forwardFlow:backwardFlow:]  (in FRC) + 316  [0x248c1c53c]"
+      },
+      {
+        "line": 458,
+        "text": "    +       !   : | + !   : |   + ! 1704 -[OpticalFlow estimateTwoWayFlowFromFirstFeatures:secondFeature:storage:outputForwardFlow:outputBackwardFlow:]  (in FRC) + 236  [0x248c43918]"
+      },
+      {
+        "line": 472,
+        "text": "    +       !   : | + !   : |   +   :   | 42 espresso_plan_submit_with_args  (in Espresso) + 232  [0x1a54cee58]"
+      },
+      {
+        "line": 474,
+        "text": "    +       !   : | + !   : |   +   :   |   + 35 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]"
+      },
+      {
+        "line": 851,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   768 HGRetimeFRC::performSynthesisRendering(HGMetalContext*, HGRef<HGCVBitmap> const&, HGRef<HGCVBitmap> const&, HGRef<HGCVBitmap>&)  (in Helium) + 556  [0x10867f10c]"
+      },
+      {
+        "line": 852,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | 454 -[FRCFrameSynthesizer synthesizeFrameForTimeScale:destination:]  (in FRC) + 184  [0x248c2cfbc]"
+      },
+      {
+        "line": 1788,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 31 -[SynthesisGridNet synthesizeFrameFromFeatureForward:backward:destination:pyramidStartLevel:callback:]  (in FRC) + 424  [0x248c40ecc]"
+      }
+    ],
+    "scope": "Selected sampled call stacks, not an exhaustive call trace or argument capture."
+  },
+  {
+    "local_path": "research/local/2026-12-15-midpoint/vt-worker-sample.txt",
+    "sha256": "ec912bf1709cb96a8427b1f6bc52969c037bbd424f9e9b038af7c8b6483a5d5d",
+    "lines": 11550,
+    "sample_header": [
+      "Analysis of sampling interpolate-resolve (pid 92427) every 1 millisecond",
+      "Process:         interpolate-resolve [92427]",
+      "Path:            /Users/USER/*/interpolate-resolve",
+      "Load Address:    0x104604000",
+      "Identifier:      interpolate-resolve",
+      "Version:         0",
+      "Code Type:       ARM64",
+      "Platform:        macOS",
+      "Parent Process:  interpolate-resolve [92419]",
+      "Target Type:     live task",
+      "",
+      "Date/Time:       2026-12-15 15:07:04.387 +0800",
+      "Launch Time:     2026-12-15 15:07:03.722 +0800",
+      "OS Version:      macOS 26.5 (25F71)",
+      "Report Version:  7",
+      "Analysis Tool:   /usr/bin/sample",
+      "----",
+      ""
+    ],
+    "selected_stack_lines": [
+      {
+        "line": 34,
+        "text": "    +             ! : |         7681 -[VEFrameProcessor internalProcessWithParameters:error:]  (in VideoEffect) + 856  [0x2803a8d88]"
+      },
+      {
+        "line": 35,
+        "text": "    +             ! : |         + 5192 -[FRCProcessor processWithFrameRateParams:error:]  (in DeepVideoProcessingCore) + 1288  [0x2474ad4ec]"
+      },
+      {
+        "line": 37,
+        "text": "    +             ! : |         + ! : 5190 -[OpticalFlowProcessor opticalFlowsFrom:to:forwardFlow:backwardFlow:streamingMode:error:]  (in DeepVideoProcessingCore) + 148  [0x2474ac47c]"
+      },
+      {
+        "line": 40,
+        "text": "    +             ! : |         + ! :   | + 2306 -[VEOpticalFlowEstimator opticalFlowsFrom:to:forwardFlow:backwardFlow:]  (in DeepVideoProcessingCore) + 332  [0x2474ca348]"
+      },
+      {
+        "line": 42,
+        "text": "    +             ! : |         + ! :   | + ! : 1174 -[VEOpticalFlow estimateFlowFromFirstFeatures:secondFeature:storage:outputFlow:]  (in DeepVideoProcessingCore) + 260  [0x2474c1814]"
+      },
+      {
+        "line": 1164,
+        "text": "    +             ! : |         + ! :   | + ! : |   + ! :   | 56 espresso_plan_submit_with_args  (in Espresso) + 232  [0x1a54cee58]"
+      },
+      {
+        "line": 1166,
+        "text": "    +             ! : |         + ! :   | + ! : |   + ! :   |   + 40 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]"
+      },
+      {
+        "line": 6571,
+        "text": "    +             ! : |         + ! 115 -[VEFrameSynthesizer synthesizeFrameForTimeScale:destination:]  (in DeepVideoProcessingCore) + 200  [0x2474d4040]"
+      },
+      {
+        "line": 6646,
+        "text": "    +             ! : |         + ! : 100 -[FrameSynthesis synthesizeFrameFromFirstImage:secondImage:flowForward:flowBackward:timeScale:frameIndex:]  (in DeepVideoProcessingCore) + 184  [0x2474d6e10]"
+      }
+    ],
+    "scope": "Selected sampled call stacks, not an exhaustive call trace or argument capture."
+  }
+]
