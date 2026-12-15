@@ -1,0 +1,299 @@
+{
+  "transcoder-sample.txt": {
+    "path": "research/local/2026-12-15-midpoint/transcoder-sample.txt",
+    "sha256": "44214fe61cf391a51db2cb8d8354c3f6fb07a19cb49f31e8ef1833a5fe1e096e",
+    "observations": {
+      "estimateTwoWayFlow": {
+        "line": 458,
+        "text": "    +       !   : | + !   : |   + ! 1704 -[OpticalFlow estimateTwoWayFlowFromFirstFeatures:secondFeature:storage:outputForwardFlow:outputBackwardFlow:]  (in FRC) + 236  [0x248c43918]",
+        "context": [
+          "    +       !   : | + !   : |   1765 -[FRCOpticalFlowEstimator opticalFlowsFrom:to:forwardFlow:backwardFlow:]  (in FRC) + 316  [0x248c1c53c]",
+          "    +       !   : | + !   : |   + 1705 -[OpticalFlow opticalFlowFirstFrame:secondFrame:flowForward:flowBackward:reUseFlow:]  (in FRC) + 264  [0x248c4429c]",
+          "    +       !   : | + !   : |   + ! 1704 -[OpticalFlow estimateTwoWayFlowFromFirstFeatures:secondFeature:storage:outputForwardFlow:outputBackwardFlow:]  (in FRC) + 236  [0x248c43918]",
+          "    +       !   : | + !   : |   + ! : 1704 _dispatch_group_wait_slow  (in libdispatch.dylib) + 56  [0x1879f4c38]",
+          "    +       !   : | + !   : |   + ! :   1704 _dlock_wait  (in libdispatch.dylib) + 56  [0x1879f48cc]",
+          "    +       !   : | + !   : |   + ! :     1704 __ulock_wait  (in libsystem_kernel.dylib) + 8  [0x187b6baf8]"
+        ]
+      },
+      "ANERuntimeEngine::compiler::forward_single": {
+        "line": 474,
+        "text": "    +       !   : | + !   : |   +   :   |   + 35 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]",
+        "context": [
+          "    +       !   : | + !   : |   +   :   | 42 espresso_plan_submit_with_args  (in Espresso) + 232  [0x1a54cee58]",
+          "    +       !   : | + !   : |   +   :   |   41 EspressoLight::espresso_plan::submit(NSObject<OS_dispatch_queue>*, void*, void*, void (espresso_error_info_t*) block_pointer)  (in Espresso) + 1428  [0x1a54ba860]",
+          "    +       !   : | + !   : |   +   :   |   + 35 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]",
+          "    +       !   : | + !   : |   +   :   |   + ! 34 -[_ANEClient doEvaluateDirectWithModel:options:request:qos:error:]  (in AppleNeuralEngine) + 1736  [0x1a7009908]",
+          "    +       !   : | + !   : |   +   :   |   + ! : 21 -[_ANEProgramForEvaluation processRequest:model:qos:qIndex:modelStringID:options:returnValue:error:]  (in AppleNeuralEngine) + 3484  [0x1a6fd1898]",
+          "    +       !   : | + !   : |   +   :   |   + ! : | 19 ANEServicesProgramProcessRequestDirect  (in ANEServices) + 1596  [0x1a5d64368]"
+        ]
+      },
+      "normalizeFramesFirstInput": {
+        "line": 620,
+        "text": "    +       !   : | + !   : |     ! 72 -[Normalization normalizeFramesFirstInput:secondInput:firstOutput:secondOutput:callback:]  (in FRC) + 1336  [0x248c2a074]",
+        "context": [
+          "    +       !   : | + !   : |   119 -[FRCOpticalFlowEstimator opticalFlowsFrom:to:forwardFlow:backwardFlow:]  (in FRC) + 252  [0x248c1c4fc]",
+          "    +       !   : | + !   : |     118 -[FRCImageProcessor preProcessFirstInput:secondInput:waitForCompletion:]  (in FRC) + 452  [0x248c2e418]",
+          "    +       !   : | + !   : |     ! 72 -[Normalization normalizeFramesFirstInput:secondInput:firstOutput:secondOutput:callback:]  (in FRC) + 1336  [0x248c2a074]",
+          "    +       !   : | + !   : |     ! : 72 -[_MTLCommandBuffer waitUntilScheduled]  (in Metal) + 76  [0x19423a4e8]",
+          "    +       !   : | + !   : |     ! :   72 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]",
+          "    +       !   : | + !   : |     ! :     72 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x187b6d50c]"
+        ]
+      },
+      "warpFeaturesPerLayer": {
+        "line": 938,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 179 -[Synthesis warpFeaturesPerLayerWithFlowForward:flowBackward:timeScale:]  (in FRC) + 240  [0x248c4b014]",
+        "context": [
+          "    +       !   : | + ! : | + ! : | +       ! :   | + 306 -[Synthesis synthesizeFrameFromFirstImage:secondImage:flowForward:flowBackward:timeScale:frameIndex:]  (in FRC) + 196  [0x248c4bae0]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! 209 -[Synthesis synthesizeImageFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in FRC) + 92  [0x248c4bef4]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 179 -[Synthesis warpFeaturesPerLayerWithFlowForward:flowBackward:timeScale:]  (in FRC) + 240  [0x248c4b014]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | 63 -[Synthesis warpFeatureLevel:timeScale:]  (in FRC) + 596  [0x248c4ad9c]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | + 35 -[Synthesis forwardWarpForLevel:feature:flow:error:timeScale:warpedOutput:fullWarp:callback:]  (in FRC) + 192  [0x248c4b314]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | + ! 28 -[Forwarp encodeToCommandBuffer:input:flow:error:timeScale:fullWarp:bestError:output:destination:]  (in FRC) + 352  [0x248c3d78c]"
+        ]
+      },
+      "filterGridNetOutput": {
+        "line": 1554,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 27 -[Synthesis filterGridNetOutput:timeScale:destination:]  (in FRC) + 144  [0x248c4d7c0]",
+        "context": [
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! :               1 object_cxxDestructFromClass(objc_object*, objc_class*)  (in libobjc.A.dylib) + 204  [0x18775be18]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! 45 -[Synthesis synthesizeImageFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in FRC) + 312  [0x248c4bfd0]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 27 -[Synthesis filterGridNetOutput:timeScale:destination:]  (in FRC) + 144  [0x248c4d7c0]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | 18 -[Synthesis encodeForwarpInputsForBlendToCommandBuffer:timeScale:]  (in FRC) + 216  [0x248c4d6c0]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | + 10 -[Synthesis encodeForwarpToCommandBuffer:level:firstTexture:secondTexture:firstWarpedTexture:secondWarpedTexture:timeScale:useFlowMagnitude:]  (in FRC) + 612  [0x248c4ca0c]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | + ! 6 -[Forwarp encodeToCommandBuffer:input:flow:error:timeScale:fullWarp:bestError:output:destination:]  (in FRC) + 352  [0x248c3d78c]"
+        ]
+      },
+      "Forwarp setCreateOcclusionMask": {
+        "line": 1719,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | + 1 -[Forwarp setCreateOcclusionMask:]  (in FRC) + 0  [0x248c3e8e4]",
+        "context": [
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | +                 1 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x187b69c34]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | 1 -[Synthesis encodeForwarpInputsForBlendToCommandBuffer:timeScale:]  (in FRC) + 176  [0x248c4d698]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | + 1 -[Forwarp setCreateOcclusionMask:]  (in FRC) + 0  [0x248c3e8e4]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | 1 -[Synthesis encodeForwarpInputsForBlendToCommandBuffer:timeScale:]  (in FRC) + 148  [0x248c4d67c]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 8 -[Synthesis filterGridNetOutput:timeScale:destination:]  (in FRC) + 60  [0x248c4d76c]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | 5 createTexturesFromCVPixelBufferWithCommandBuffer  (in FRC) + 676  [0x248c4f018]"
+        ]
+      },
+      "encodeBlendTexturesToCommandBuffer": {
+        "line": 1785,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | + ! :   1 -[Forwarp encodeBlendTexturesToCommandBuffer:firstWarpedTexture:secondWarpedTexture:forwardErrorMap:backwardErrorMap:synthesizedTexture:timeScale:synthesizedImageWeight:destination:]  (in FRC) + 304  [0x248c3dea0]",
+        "context": [
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : |     1 -[__NSArrayM insertObject:atIndex:]  (in CoreFoundation) + 0  [0x187c0b294]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 1 -[Synthesis filterGridNetOutput:timeScale:destination:]  (in FRC) + 192  [0x248c4d7f0]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! :   1 -[Forwarp encodeBlendTexturesToCommandBuffer:firstWarpedTexture:secondWarpedTexture:forwardErrorMap:backwardErrorMap:synthesizedTexture:timeScale:synthesizedImageWeight:destination:]  (in FRC) + 304  [0x248c3dea0]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! :     1 objc_msgSend  (in libobjc.A.dylib) + 8  [0x187751808]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! 38 -[Synthesis synthesizeImageFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in FRC) + 172  [0x248c4bf44]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 31 -[SynthesisGridNet synthesizeFrameFromFeatureForward:backward:destination:pyramidStartLevel:callback:]  (in FRC) + 424  [0x248c40ecc]"
+        ]
+      },
+      "SynthesisGridNet synthesize": {
+        "line": 1788,
+        "text": "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 31 -[SynthesisGridNet synthesizeFrameFromFeatureForward:backward:destination:pyramidStartLevel:callback:]  (in FRC) + 424  [0x248c40ecc]",
+        "context": [
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! :     1 objc_msgSend  (in libobjc.A.dylib) + 8  [0x187751808]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! 38 -[Synthesis synthesizeImageFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in FRC) + 172  [0x248c4bf44]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : 31 -[SynthesisGridNet synthesizeFrameFromFeatureForward:backward:destination:pyramidStartLevel:callback:]  (in FRC) + 424  [0x248c40ecc]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : | 31 espresso_plan_submit_with_args  (in Espresso) + 232  [0x1a54cee58]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : |   28 EspressoLight::espresso_plan::submit(NSObject<OS_dispatch_queue>*, void*, void*, void (espresso_error_info_t*) block_pointer)  (in Espresso) + 1428  [0x1a54ba860]",
+          "    +       !   : | + ! : | + ! : | +       ! :   | + ! : |   + 24 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]"
+        ]
+      },
+      "estimateStageFlow": {
+        "line": 10297,
+        "text": "    +         !         254 -[OpticalFlow estimateStageFlowFromFirstFeatures:secondFeature:storage:baseStage:startLevel:lastLevel:startFlow:outputFlow:callback:]  (in FRC) + 572  [0x248c43068]",
+        "context": [
+          "    +         !       :     1 -[IOGPUMetalCommandBuffer device]  (in IOGPU) + 0  [0x1acd54ce8]",
+          "    +         !       254 -[OpticalFlow estimateFlowFromFirstFeatures:secondFeature:storage:outputFlow:callback:]  (in FRC) + 400  [0x248c42cd4]",
+          "    +         !         254 -[OpticalFlow estimateStageFlowFromFirstFeatures:secondFeature:storage:baseStage:startLevel:lastLevel:startFlow:outputFlow:callback:]  (in FRC) + 572  [0x248c43068]",
+          "    +         !           140 -[OpticalFlow estimateFlowLevel:withEstimator:firstFeatures:secondFeatures:correlation:upscaledFlow:warpedImage:prevFlow:outputFlow:callback:waitForComplete:]  (in FRC) + 844  [0x248c42750]",
+          "    +         !           | 140 -[_MTLCommandBuffer waitUntilScheduled]  (in Metal) + 76  [0x19423a4e8]",
+          "    +         !           |   139 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]"
+        ]
+      }
+    },
+    "not_sampled_patterns": [
+      "preProcessHomography",
+      "registerImage0:",
+      "HomographyFlow postprocess",
+      "SIFTFeatureExtraction ExtractKeyPoint",
+      "flowAdaptationFirstFrame",
+      "FRCFlowAdaptationDecoder estimate",
+      "createConsistencyMap",
+      "FlowConsistency encodeTo",
+      "synthesizeImageWithFlowSplatting",
+      "encodeWarpPyramid"
+    ]
+  },
+  "vt-worker-sample.txt": {
+    "path": "research/local/2026-12-15-midpoint/vt-worker-sample.txt",
+    "sha256": "ec912bf1709cb96a8427b1f6bc52969c037bbd424f9e9b038af7c8b6483a5d5d",
+    "observations": {
+      "estimateStageFlow": {
+        "line": 43,
+        "text": "    +             ! : |         + ! :   | + ! : | 1174 -[VEOpticalFlow estimateStageFlowFromFirstFeatures:secondFeature:storage:baseStage:startLevel:lastLevel:startFlow:outputFlow:]  (in DeepVideoProcessingCore) + 316  [0x2474c19ac]",
+        "context": [
+          "    +             ! : |         + ! :   | + ! 1175 -[VEOpticalFlow opticalFlowFirstFrame:secondFrame:flowForward:flowBackward:reUseFlow:]  (in DeepVideoProcessingCore) + 200  [0x2474c292c]",
+          "    +             ! : |         + ! :   | + ! : 1174 -[VEOpticalFlow estimateFlowFromFirstFeatures:secondFeature:storage:outputFlow:]  (in DeepVideoProcessingCore) + 260  [0x2474c1814]",
+          "    +             ! : |         + ! :   | + ! : | 1174 -[VEOpticalFlow estimateStageFlowFromFirstFeatures:secondFeature:storage:baseStage:startLevel:lastLevel:startFlow:outputFlow:]  (in DeepVideoProcessingCore) + 316  [0x2474c19ac]",
+          "    +             ! : |         + ! :   | + ! : |   396 -[VEOpticalFlow estimateFlowLevel:withEstimator:firstFeatures:secondFeatures:correlation:upscaledFlow:warpedImage:prevFlow:outputFlow:waitForComplete:]  (in DeepVideoProcessingCore) + 856  [0x2474c14f4]",
+          "    +             ! : |         + ! :   | + ! : |   + 396 -[_MTLCommandBuffer waitUntilScheduled]  (in Metal) + 76  [0x19423a4e8]",
+          "    +             ! : |         + ! :   | + ! : |   +   396 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]"
+        ]
+      },
+      "ANERuntimeEngine::compiler::forward_single": {
+        "line": 1166,
+        "text": "    +             ! : |         + ! :   | + ! : |   + ! :   |   + 40 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]",
+        "context": [
+          "    +             ! : |         + ! :   | + ! : |   + ! :   | 56 espresso_plan_submit_with_args  (in Espresso) + 232  [0x1a54cee58]",
+          "    +             ! : |         + ! :   | + ! : |   + ! :   |   50 EspressoLight::espresso_plan::submit(NSObject<OS_dispatch_queue>*, void*, void*, void (espresso_error_info_t*) block_pointer)  (in Espresso) + 1428  [0x1a54ba860]",
+          "    +             ! : |         + ! :   | + ! : |   + ! :   |   + 40 Espresso::ANERuntimeEngine::compiler::forward_single_ane_segment(std::shared_ptr<Espresso::abstract_batch> const&, NSObject<OS_dispatch_queue>*, void (bool, NSError*) block_pointer)  (in Espresso) + 2368  [0x1a59238e8]",
+          "    +             ! : |         + ! :   | + ! : |   + ! :   |   + ! 40 -[_ANEClient doEvaluateDirectWithModel:options:request:qos:error:]  (in AppleNeuralEngine) + 1736  [0x1a7009908]",
+          "    +             ! : |         + ! :   | + ! : |   + ! :   |   + !   32 -[_ANEProgramForEvaluation processRequest:model:qos:qIndex:modelStringID:options:returnValue:error:]  (in AppleNeuralEngine) + 3484  [0x1a6fd1898]",
+          "    +             ! : |         + ! :   | + ! : |   + ! :   |   + !   : 31 ANEServicesProgramProcessRequestDirect  (in ANEServices) + 1596  [0x1a5d64368]"
+        ]
+      },
+      "normalizeFramesFirstInput": {
+        "line": 3079,
+        "text": "    +             ! : |         + ! :   | + ! : 133 -[OFNormalization normalizeFramesFirstInput:secondInput:firstOutput:secondOutput:callback:]  (in DeepVideoProcessingCore) + 1128  [0x2474b5060]",
+        "context": [
+          "    +             ! : |         + ! :   | + 172 -[VEOpticalFlowEstimator opticalFlowsFrom:to:forwardFlow:backwardFlow:]  (in DeepVideoProcessingCore) + 268  [0x2474ca308]",
+          "    +             ! : |         + ! :   | + ! 170 -[ImageProcessor preProcessFirstInput:secondInput:waitForCompletion:]  (in DeepVideoProcessingCore) + 452  [0x2474cc40c]",
+          "    +             ! : |         + ! :   | + ! : 133 -[OFNormalization normalizeFramesFirstInput:secondInput:firstOutput:secondOutput:callback:]  (in DeepVideoProcessingCore) + 1128  [0x2474b5060]",
+          "    +             ! : |         + ! :   | + ! : | 133 -[_MTLCommandBuffer waitUntilScheduled]  (in Metal) + 76  [0x19423a4e8]",
+          "    +             ! : |         + ! :   | + ! : |   133 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]",
+          "    +             ! : |         + ! :   | + ! : |     133 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x187b6d50c]"
+        ]
+      },
+      "HomographyFlow postprocess": {
+        "line": 3220,
+        "text": "    +             ! : |         + ! :   |   6 -[HomographyFlow postprocessFlowWithhomographyMatrix21:matrix12:inputForwardFlow:inputBackwardFlow:outputForwardFlow:outputBackwardFlow:downscaleFacttor:]  (in DeepVideoProcessingCore) + 140  [0x2474b2f40]",
+        "context": [
+          "    +             ! : |         + ! :   | + 1 -[VEOpticalFlowEstimator opticalFlowsFrom:to:forwardFlow:backwardFlow:]  (in DeepVideoProcessingCore) + 348  [0x2474ca358]",
+          "    +             ! : |         + ! :   | 16 -[GenericFlow computeForwardFlow:backwardFlow:]  (in DeepVideoProcessingCore) + 316  [0x2474cf8f0]",
+          "    +             ! : |         + ! :   |   6 -[HomographyFlow postprocessFlowWithhomographyMatrix21:matrix12:inputForwardFlow:inputBackwardFlow:outputForwardFlow:outputBackwardFlow:downscaleFacttor:]  (in DeepVideoProcessingCore) + 140  [0x2474b2f40]",
+          "    +             ! : |         + ! :   |   ! 4 createTexturesFromCVPixelBufferWithCommandBuffer  (in DeepVideoProcessingCore) + 532  [0x2474e4e00]",
+          "    +             ! : |         + ! :   |   ! : 2 copyBufferToTextureWithCPU  (in DeepVideoProcessingCore) + 176  [0x2474e66d0]",
+          "    +             ! : |         + ! :   |   ! : | 2 -[AGXG16XFamilyTexture replaceRegion:mipmapLevel:slice:withBytes:bytesPerRow:bytesPerImage:]  (in AGXMetalG16X) + 92  [0x11535198c]"
+        ]
+      },
+      "preProcessHomography": {
+        "line": 3289,
+        "text": "    +             ! : |         + ! :   | 2390 -[GenericFlow preProcessHomographyFirstFrame:secondFrame:previousFlow:]  (in DeepVideoProcessingCore) + 332  [0x2474cf608]",
+        "context": [
+          "    +             ! : |         + ! :   |         1 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x187b6d50c]",
+          "    +             ! : |         + ! :   2401 -[GenericFlow processWithFirstFrame:secondFrame:forwardFlow:backwardFlow:streamingMode:error:]  (in DeepVideoProcessingCore) + 356  [0x2474cf258]",
+          "    +             ! : |         + ! :   | 2390 -[GenericFlow preProcessHomographyFirstFrame:secondFrame:previousFlow:]  (in DeepVideoProcessingCore) + 332  [0x2474cf608]",
+          "    +             ! : |         + ! :   | + 2356 -[ImageReg registerImage0:toImage1:Normalize:]  (in DeepVideoProcessingCore) + 244  [0x2474c4984]",
+          "    +             ! : |         + ! :   | + ! 1685 -[ImageReg extractHomographyFromPrev:ToCurr:]  (in DeepVideoProcessingCore) + 160  [0x2474c4b08]",
+          "    +             ! : |         + ! :   | + ! : 1675 -[SIFTFeatureExtraction detect1:toHdr1:detect2:toHdr2:count1:count2:]  (in DeepVideoProcessingCore) + 140  [0x2474bf84c]"
+        ]
+      },
+      "registerImage0:": {
+        "line": 3290,
+        "text": "    +             ! : |         + ! :   | + 2356 -[ImageReg registerImage0:toImage1:Normalize:]  (in DeepVideoProcessingCore) + 244  [0x2474c4984]",
+        "context": [
+          "    +             ! : |         + ! :   2401 -[GenericFlow processWithFirstFrame:secondFrame:forwardFlow:backwardFlow:streamingMode:error:]  (in DeepVideoProcessingCore) + 356  [0x2474cf258]",
+          "    +             ! : |         + ! :   | 2390 -[GenericFlow preProcessHomographyFirstFrame:secondFrame:previousFlow:]  (in DeepVideoProcessingCore) + 332  [0x2474cf608]",
+          "    +             ! : |         + ! :   | + 2356 -[ImageReg registerImage0:toImage1:Normalize:]  (in DeepVideoProcessingCore) + 244  [0x2474c4984]",
+          "    +             ! : |         + ! :   | + ! 1685 -[ImageReg extractHomographyFromPrev:ToCurr:]  (in DeepVideoProcessingCore) + 160  [0x2474c4b08]",
+          "    +             ! : |         + ! :   | + ! : 1675 -[SIFTFeatureExtraction detect1:toHdr1:detect2:toHdr2:count1:count2:]  (in DeepVideoProcessingCore) + 140  [0x2474bf84c]",
+          "    +             ! : |         + ! :   | + ! : | 1100 -[SIFTFeatureExtraction ExtractKeyPointFromInput1:toHdr1:Input2:toHdr2:count1:count2:]  (in DeepVideoProcessingCore) + 456  [0x2474bfac8]"
+        ]
+      },
+      "SIFTFeatureExtraction ExtractKeyPoint": {
+        "line": 3293,
+        "text": "    +             ! : |         + ! :   | + ! : | 1100 -[SIFTFeatureExtraction ExtractKeyPointFromInput1:toHdr1:Input2:toHdr2:count1:count2:]  (in DeepVideoProcessingCore) + 456  [0x2474bfac8]",
+        "context": [
+          "    +             ! : |         + ! :   | + ! 1685 -[ImageReg extractHomographyFromPrev:ToCurr:]  (in DeepVideoProcessingCore) + 160  [0x2474c4b08]",
+          "    +             ! : |         + ! :   | + ! : 1675 -[SIFTFeatureExtraction detect1:toHdr1:detect2:toHdr2:count1:count2:]  (in DeepVideoProcessingCore) + 140  [0x2474bf84c]",
+          "    +             ! : |         + ! :   | + ! : | 1100 -[SIFTFeatureExtraction ExtractKeyPointFromInput1:toHdr1:Input2:toHdr2:count1:count2:]  (in DeepVideoProcessingCore) + 456  [0x2474bfac8]",
+          "    +             ! : |         + ! :   | + ! : | + 1092 -[SIFTFeatureExtraction findScaleSpaceExtremaWithWaitForComplete:ind:]  (in DeepVideoProcessingCore) + 372  [0x2474c0258]",
+          "    +             ! : |         + ! :   | + ! : | + ! 1092 -[_MTLCommandBuffer waitUntilCompleted]  (in Metal) + 76  [0x19423e944]",
+          "    +             ! : |         + ! :   | + ! : | + !   1092 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]"
+        ]
+      },
+      "flowAdaptationFirstFrame": {
+        "line": 4434,
+        "text": "    +             ! : |         + ! : 359 -[VEOpticalFlow flowAdaptationFirstFrame:secondFrame:inputFlowForward:inputFlowBackward:outputFlowForward:outputFlowBackward:]  (in DeepVideoProcessingCore) + 200  [0x2474c2a28]",
+        "context": [
+          "    +             ! : |         + 1314 -[FRCProcessor processWithFrameRateParams:error:]  (in DeepVideoProcessingCore) + 1632  [0x2474ad644]",
+          "    +             ! : |         + ! 1207 -[VEOpticalFlowEstimator flowAdaptationFrom:to:inputForwardFlow:inputBackwardFlow:outputForwardFlow:outputBackwardFlow:]  (in DeepVideoProcessingCore) + 488  [0x2474caacc]",
+          "    +             ! : |         + ! : 359 -[VEOpticalFlow flowAdaptationFirstFrame:secondFrame:inputFlowForward:inputFlowBackward:outputFlowForward:outputFlowBackward:]  (in DeepVideoProcessingCore) + 200  [0x2474c2a28]",
+          "    +             ! : |         + ! : | 175 -[VEOpticalFlow adaptFlowFromFirstFeatures:secondFeature:storage:inputFlow:outputFlow:]  (in DeepVideoProcessingCore) + 680  [0x2474c1cf0]",
+          "    +             ! : |         + ! : | + 175 -[_MTLCommandBuffer waitUntilScheduled]  (in Metal) + 76  [0x19423a4e8]",
+          "    +             ! : |         + ! : | +   175 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]"
+        ]
+      },
+      "FRCFlowAdaptationDecoder estimate": {
+        "line": 4566,
+        "text": "    +             ! : |         + ! : | + 17 -[FRCFlowAdaptationDecoder estimateFlow:correlation:flow:output:callback:]  (in DeepVideoProcessingCore) + 208  [0x2474c69ec]",
+        "context": [
+          "    +             ! : |         + ! : | +                 1 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x187b69c34]",
+          "    +             ! : |         + ! : | 18 -[VEOpticalFlow adaptFlowFromFirstFeatures:secondFeature:storage:inputFlow:outputFlow:]  (in DeepVideoProcessingCore) + 756  [0x2474c1d3c]",
+          "    +             ! : |         + ! : | + 17 -[FRCFlowAdaptationDecoder estimateFlow:correlation:flow:output:callback:]  (in DeepVideoProcessingCore) + 208  [0x2474c69ec]",
+          "    +             ! : |         + ! : | + ! 17 _dispatch_lane_barrier_sync_invoke_and_complete  (in libdispatch.dylib) + 56  [0x187a02360]",
+          "    +             ! : |         + ! : | + !   17 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x187a0c4b0]",
+          "    +             ! : |         + ! : | + !     16 __74-[FRCFlowAdaptationDecoder estimateFlow:correlation:flow:output:callback:]_block_invoke  (in DeepVideoProcessingCore) + 216  [0x2474c6b08]"
+        ]
+      },
+      "createConsistencyMap": {
+        "line": 5981,
+        "text": "    +             ! : |         + ! : | 379 -[FrameSynthesis createConsistencyMapFromFirstImage:secondImage:flowForward:flowBackward:]  (in DeepVideoProcessingCore) + 284  [0x2474d82bc]",
+        "context": [
+          "    +             ! : |         + ! 687 -[VEFrameSynthesizer setFirstFrame:secondFrame:forwardFlow:backwardFlow:]  (in DeepVideoProcessingCore) + 484  [0x2474d3ed8]",
+          "    +             ! : |         + ! : 637 -[FrameSynthesis createFeaturesFromFirstImage:secondImage:flowForward:flowBackward:skipFirstFramePreProcessing:]  (in DeepVideoProcessingCore) + 340  [0x2474d6f8c]",
+          "    +             ! : |         + ! : | 379 -[FrameSynthesis createConsistencyMapFromFirstImage:secondImage:flowForward:flowBackward:]  (in DeepVideoProcessingCore) + 284  [0x2474d82bc]",
+          "    +             ! : |         + ! : | + 340 createTexturesFromCVPixelBufferFlow2C  (in DeepVideoProcessingCore) + 64  [0x2474e6164]",
+          "    +             ! : |         + ! : | + ! 340 CVPixelBufferLockBaseAddress  (in CoreVideo) + 76  [0x1925749e4]",
+          "    +             ! : |         + ! : | + !   340 CVPixelBufferBacking::lockBaseAddress(unsigned long long)  (in CoreVideo) + 276  [0x192574b30]"
+        ]
+      },
+      "FlowConsistency encodeTo": {
+        "line": 6065,
+        "text": "    +             ! : |         + ! : | + ! 4 -[FlowConsistency encodeToCommandBuffer:forwardFlow:backwardFlow:forwardConsistencyMap:backwardConsistencyMap:]  (in DeepVideoProcessingCore) + 100  [0x2474b1a58]",
+        "context": [
+          "    +             ! : |         + ! : | 13 -[FrameSynthesis createConsistencyMapFromFirstImage:secondImage:flowForward:flowBackward:]  (in DeepVideoProcessingCore) + 500  [0x2474d8394]",
+          "    +             ! : |         + ! : | + 5 -[FrameSynthesis encodeConsistencyMapCreationWithFlowToCommandBuffer:firstSource:secondSource:forwardFlow:backwardFlow:firstForwarpInput:secondForwarpInput:]  (in DeepVideoProcessingCore) + 316  [0x2474d865c]",
+          "    +             ! : |         + ! : | + ! 4 -[FlowConsistency encodeToCommandBuffer:forwardFlow:backwardFlow:forwardConsistencyMap:backwardConsistencyMap:]  (in DeepVideoProcessingCore) + 100  [0x2474b1a58]",
+          "    +             ! : |         + ! : | + ! : 2 -[FlowConsistency encodeUnomalizedMapCreationToCommandBuffer:forwardFlow:backwardFlow:forwardConsistencyMap:backwardConsistencyMap:]  (in DeepVideoProcessingCore) + 96  [0x2474b1b20]",
+          "    +             ! : |         + ! : | + ! : | 2 -[AGXG16XFamilyCommandBuffer computeCommandEncoder]  (in AGXMetalG16X) + 236  [0x115291690]",
+          "    +             ! : |         + ! : | + ! : |   2 -[AGXG16XFamilyCommandBuffer computeCommandEncoderWithConfig:]  (in AGXMetalG16X) + 164  [0x115291768]"
+        ]
+      },
+      "synthesizeImageWithFlowSplatting": {
+        "line": 6647,
+        "text": "    +             ! : |         + ! : | 67 -[FrameSynthesis synthesizeImageWithFlowSplattingFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in DeepVideoProcessingCore) + 1400  [0x2474d80ec]",
+        "context": [
+          "    +             ! : |         + ! 105 -[VEFrameSynthesizer synthesizeFrameForTimeScale:destination:]  (in DeepVideoProcessingCore) + 172  [0x2474d4024]",
+          "    +             ! : |         + ! : 100 -[FrameSynthesis synthesizeFrameFromFirstImage:secondImage:flowForward:flowBackward:timeScale:frameIndex:]  (in DeepVideoProcessingCore) + 184  [0x2474d6e10]",
+          "    +             ! : |         + ! : | 67 -[FrameSynthesis synthesizeImageWithFlowSplattingFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in DeepVideoProcessingCore) + 1400  [0x2474d80ec]",
+          "    +             ! : |         + ! : | + 67 -[_MTLCommandBuffer waitUntilScheduled]  (in Metal) + 76  [0x19423a4e8]",
+          "    +             ! : |         + ! : | +   67 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x187bae128]",
+          "    +             ! : |         + ! : | +     67 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x187b6d50c]"
+        ]
+      },
+      "encodeWarpPyramid": {
+        "line": 6773,
+        "text": "    +             ! : |         + ! : | + 1 -[FrameSynthesis encodeWarpPyramidToCommandBuffer:forwardFlow:backwardFlow:forwarpConsistency:backwardConsistency:timeScale:destination:]  (in DeepVideoProcessingCore) + 332  [0x2474d896c]",
+        "context": [
+          "    +             ! : |         + ! : | +                         1 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x187b69c34]",
+          "    +             ! : |         + ! : | 2 -[FrameSynthesis synthesizeImageWithFlowSplattingFromFirstImage:secondImage:flowForward:flowBackward:timeScale:destination:]  (in DeepVideoProcessingCore) + 1272  [0x2474d806c]",
+          "    +             ! : |         + ! : | + 1 -[FrameSynthesis encodeWarpPyramidToCommandBuffer:forwardFlow:backwardFlow:forwarpConsistency:backwardConsistency:timeScale:destination:]  (in DeepVideoProcessingCore) + 332  [0x2474d896c]",
+          "    +             ! : |         + ! : | + ! 1 -[FRCPyramid encode3x3GaussianFilterToCommandBuffer:source:destination:]  (in DeepVideoProcessingCore) + 252  [0x2474d9d40]",
+          "    +             ! : |         + ! : | + !   1 -[AGXG16XFamilyComputeContext dispatchThreadgroups:threadsPerThreadgroup:]  (in AGXMetalG16X) + 596  [0x11531044c]",
+          "    +             ! : |         + ! : | + !     1 AGX::ComputeContext<AGX::HAL200::Encoders, AGX::HAL200::Classes, AGX::HAL200::ObjClasses, AGX::HAL200::CommandEncoding, AGX::HAL200::EncoderComputeServiceClasses>::executeKernelCommonImpl(eAGXDataBufferPools, MTLSize, MTLSize, unsigned long long*)  (in AGXMetalG16X) + 152  [0x11531066c]"
+        ]
+      }
+    },
+    "not_sampled_patterns": [
+      "estimateTwoWayFlow",
+      "warpFeaturesPerLayer",
+      "SynthesisGridNet synthesize",
+      "filterGridNetOutput",
+      "encodeBlendTexturesToCommandBuffer",
+      "Forwarp setCreateOcclusionMask"
+    ]
+  },
+  "limitations": "Statistical samples of specific runs: missing samples do not prove code or feature absence. Symbol names support processing-stage interpretation, not exact formulas or model selection."
+}

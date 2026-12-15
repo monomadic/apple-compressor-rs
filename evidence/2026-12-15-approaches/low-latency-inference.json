@@ -1,0 +1,15 @@
+{
+  "all_requests_succeeded" : true,
+  "format" : "420v",
+  "height" : 360,
+  "os" : "Version 26.5 (Build 25F71)",
+  "output_luma_at_x108_y150" : 171,
+  "output_luma_max" : 224,
+  "output_luma_min" : 0,
+  "output_luma_sha256" : "16ccdbb4aab2c7f61fecbc1aee77faf02b748926c2e0ef2de1e8b26f09669cc1",
+  "phase" : 0.5,
+  "scope" : "Repeated synthetic two-frame midpoint requests for sampling; not a latency benchmark or image-quality validation.",
+  "session_started" : true,
+  "successful_requests" : 2000,
+  "width" : 640
+}

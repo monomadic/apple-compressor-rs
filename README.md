@@ -19,6 +19,8 @@ These findings describe the inspected installation. They do not prove runtime mo
 
 The subsequent [December 15 runtime experiment](evidence/2026-12-15-midpoint/REPORT.md) observed Compressor using FRC optical flow and synthesis, while the tested VideoToolbox revision-1 path used VE implementations inside DeepVideoProcessingCore. Outputs differed beyond repeat variation. Exact model selection and the cause of the pixel differences remain unresolved; the October static dependency survey alone does not establish a shared active implementation.
 
+The [approach comparison](evidence/2026-12-15-approaches/REPORT.md) further identifies Compressor's learned GridNet synthesis versus the tested editing converter's flow-splatting synthesis, related motion-model structures with different weight storage, and a separate VideoProcessing path for low-latency interpolation. It includes resource-inspection tools and public API probes; it does not establish a quality or speed winner.
+
 ## Repository map
 
 | Path | Purpose |

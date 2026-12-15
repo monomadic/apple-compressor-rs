@@ -1,0 +1,177 @@
+{
+  "dimensions" : [
+    640,
+    360
+  ],
+  "frame_rate_conversion" : {
+    "configurations" : [
+      {
+        "configuration_accepted" : true,
+        "destination_attributes" : {
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : [
+            1380411457
+          ],
+          "Width" : 640
+        },
+        "formats" : [
+          {
+            "fourcc" : "RGhA",
+            "value" : 1380411457
+          }
+        ],
+        "quality" : 1,
+        "revision" : 1,
+        "source_attributes" : {
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : [
+            1380411457
+          ],
+          "Width" : 640
+        }
+      },
+      {
+        "configuration_accepted" : true,
+        "destination_attributes" : {
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : [
+            1380411457
+          ],
+          "Width" : 640
+        },
+        "formats" : [
+          {
+            "fourcc" : "RGhA",
+            "value" : 1380411457
+          }
+        ],
+        "quality" : 2,
+        "revision" : 1,
+        "source_attributes" : {
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : [
+            1380411457
+          ],
+          "Width" : 640
+        }
+      }
+    ],
+    "default_revision" : 1,
+    "supported" : true,
+    "supported_revisions" : [
+      1
+    ]
+  },
+  "low_latency" : {
+    "spatial_2x_configuration" : {
+      "configuration_accepted" : true,
+      "destination_attributes" : {
+        "ExtendedPixelsBottom" : 16,
+        "ExtendedPixelsRight" : 0,
+        "Height" : 720,
+        "IOSurfaceProperties" : {
+
+        },
+        "PixelFormatType" : 875704438,
+        "Width" : 1280
+      },
+      "formats" : [
+        {
+          "fourcc" : "420v",
+          "value" : 875704438
+        }
+      ],
+      "source_attributes" : {
+        "ExtendedPixelsBottom" : 8,
+        "ExtendedPixelsRight" : 0,
+        "Height" : 360,
+        "IOSurfaceProperties" : {
+
+        },
+        "PixelFormatType" : 875704438,
+        "Width" : 640
+      }
+    },
+    "supported" : true,
+    "temporal_configurations" : [
+      {
+        "configuration_accepted" : true,
+        "destination_attributes" : {
+          "ExtendedPixelsBottom" : 8,
+          "ExtendedPixelsRight" : 0,
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : 875704438,
+          "Width" : 640
+        },
+        "formats" : [
+          {
+            "fourcc" : "420v",
+            "value" : 875704438
+          }
+        ],
+        "reported_number_of_interpolated_frames" : 0,
+        "requested_temporal_level" : 1,
+        "source_attributes" : {
+          "ExtendedPixelsBottom" : 8,
+          "ExtendedPixelsRight" : 0,
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : 875704438,
+          "Width" : 640
+        },
+        "spatial_scale_factor" : 1
+      },
+      {
+        "configuration_accepted" : true,
+        "destination_attributes" : {
+          "ExtendedPixelsBottom" : 8,
+          "ExtendedPixelsRight" : 0,
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : 875704438,
+          "Width" : 640
+        },
+        "formats" : [
+          {
+            "fourcc" : "420v",
+            "value" : 875704438
+          }
+        ],
+        "reported_number_of_interpolated_frames" : 0,
+        "requested_temporal_level" : 2,
+        "source_attributes" : {
+          "ExtendedPixelsBottom" : 8,
+          "ExtendedPixelsRight" : 0,
+          "Height" : 360,
+          "IOSurfaceProperties" : {
+
+          },
+          "PixelFormatType" : 875704438,
+          "Width" : 640
+        },
+        "spatial_scale_factor" : 1
+      }
+    ]
+  },
+  "os" : "Version 26.5 (Build 25F71)",
+  "scope" : "Public configuration queries only; no processing sessions or inference requests."
+}

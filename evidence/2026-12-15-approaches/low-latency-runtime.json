@@ -1,0 +1,223 @@
+{
+  "scope": "Statistical runtime sample of synthetic low-latency midpoint inference; active module established, architecture and model identity not recovered.",
+  "capture": "research/local/2026-12-15-approaches/low-latency-sample.txt",
+  "sha256": "783be2a2875154df3dce3ca11352f705b19b300dd3aaa2acb65f704d7cf2e4b9",
+  "lines": [
+    {
+      "line": 1,
+      "text": "Analysis of sampling probe_vt_low_latency (pid 64711) every 1 millisecond"
+    },
+    {
+      "line": 2,
+      "text": "Process:         probe_vt_low_latency [64711]"
+    },
+    {
+      "line": 3,
+      "text": "Path:            /Users/USER/*/probe_vt_low_latency"
+    },
+    {
+      "line": 4,
+      "text": "Load Address:    0x1049a8000"
+    },
+    {
+      "line": 5,
+      "text": "Identifier:      probe_vt_low_latency"
+    },
+    {
+      "line": 6,
+      "text": "Version:         0"
+    },
+    {
+      "line": 7,
+      "text": "Code Type:       ARM64"
+    },
+    {
+      "line": 8,
+      "text": "Platform:        macOS"
+    },
+    {
+      "line": 9,
+      "text": "Parent Process:  Python [64705]"
+    },
+    {
+      "line": 10,
+      "text": "Target Type:     live task"
+    },
+    {
+      "line": 11,
+      "text": ""
+    },
+    {
+      "line": 12,
+      "text": "Date/Time:       2026-12-15 20:45:26.767 +0800"
+    },
+    {
+      "line": 13,
+      "text": "Launch Time:     2026-12-15 20:45:24.646 +0800"
+    },
+    {
+      "line": 14,
+      "text": "OS Version:      macOS 26.5 (25F71)"
+    },
+    {
+      "line": 15,
+      "text": "Report Version:  7"
+    },
+    {
+      "line": 16,
+      "text": "Analysis Tool:   /usr/bin/sample"
+    },
+    {
+      "line": 17,
+      "text": "----"
+    },
+    {
+      "line": 24,
+      "text": "    +   !   1509 _dispatch_lane_barrier_sync_invoke_and_complete  (in libdispatch.dylib) + 56  [0x187a02360]"
+    },
+    {
+      "line": 25,
+      "text": "    +   !     1509 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x187a0c4b0]"
+    },
+    {
+      "line": 26,
+      "text": "    +   !       1509 ???  (in VideoToolbox)  load address 0x199bdf000 + 0x2fec34  [0x199eddc34]"
+    },
+    {
+      "line": 27,
+      "text": "    +   !         1488 ???  (in VideoToolbox)  load address 0x199bdf000 + 0x2cd12c  [0x199eac12c]"
+    },
+    {
+      "line": 28,
+      "text": "    +   !         : 1488 _dispatch_group_wait_slow  (in libdispatch.dylib) + 56  [0x1879f4c38]"
+    },
+    {
+      "line": 29,
+      "text": "    +   !         :   1488 _dlock_wait  (in libdispatch.dylib) + 56  [0x1879f48cc]"
+    },
+    {
+      "line": 30,
+      "text": "    +   !         :     1488 __ulock_wait  (in libsystem_kernel.dylib) + 8  [0x187b6baf8]"
+    },
+    {
+      "line": 31,
+      "text": "    +   !         19 ???  (in VideoToolbox)  load address 0x199bdf000 + 0x2cd108  [0x199eac108]"
+    },
+    {
+      "line": 32,
+      "text": "    +   !         : 12 ???  (in VideoProcessing)  load address 0x1b8e72000 + 0x5080c  [0x1b8ec280c]"
+    },
+    {
+      "line": 33,
+      "text": "    +   !         : | 9 _dispatch_event_loop_poke  (in libdispatch.dylib) + 336  [0x187a14eb0]"
+    },
+    {
+      "line": 34,
+      "text": "    +   !         : | + 9 _dispatch_kq_poll  (in libdispatch.dylib) + 220  [0x187a15a64]"
+    },
+    {
+      "line": 35,
+      "text": "    +   !         : | +   9 kevent_id  (in libsystem_kernel.dylib) + 8,4  [0x187b6ba74,0x187b6ba70]"
+    },
+    {
+      "line": 142,
+      "text": "    1480 Thread_113759544   DispatchQueue_117: com.apple.VideoProcessing.VideoInterpolationQueue  (serial)"
+    },
+    {
+      "line": 143,
+      "text": "    + 1480 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x187ba8c10]"
+    },
+    {
+      "line": 144,
+      "text": "    +   1480 _pthread_wqthread  (in libsystem_pthread.dylib) + 292  [0x187ba9ec0]"
+    },
+    {
+      "line": 145,
+      "text": "    +     1480 _dispatch_workloop_worker_thread  (in libdispatch.dylib) + 720  [0x187a05734]"
+    },
+    {
+      "line": 146,
+      "text": "    +       1480 _dispatch_root_queue_drain_deferred_wlh  (in libdispatch.dylib) + 284  [0x187a05e34]"
+    },
+    {
+      "line": 147,
+      "text": "    +         1480 _dispatch_lane_invoke  (in libdispatch.dylib) + 392  [0x1879fbb2c]"
+    },
+    {
+      "line": 148,
+      "text": "    +           1480 _dispatch_lane_serial_drain  (in libdispatch.dylib) + 740  [0x1879fb030]"
+    },
+    {
+      "line": 149,
+      "text": "    +             1480 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x187a0c4b0]"
+    },
+    {
+      "line": 150,
+      "text": "    +               1479 _dispatch_call_block_and_release  (in libdispatch.dylib) + 32  [0x1879f2a28]"
+    },
+    {
+      "line": 151,
+      "text": "    +               ! 1479 ???  (in VideoProcessing)  load address 0x1b8e72000 + 0x508f8  [0x1b8ec28f8]"
+    },
+    {
+      "line": 152,
+      "text": "    +               !   1460 ???  (in VideoProcessing)  load address 0x1b8e72000 + 0x51028  [0x1b8ec3028]"
+    },
+    {
+      "line": 153,
+      "text": "    +               !   : 1439 ???  (in VideoProcessing)  load address 0x1b8e72000 + 0x28e0c  [0x1b8e9ae0c]"
+    },
+    {
+      "line": 154,
+      "text": "    +               !   : | 1438 espresso_plan_execute_sync  (in Espresso) + 132  [0x1a54cbd9c]"
+    },
+    {
+      "line": 155,
+      "text": "    +               !   : | + 1437 EspressoLight::espresso_plan::execute_sync()  (in Espresso) + 436  [0x1a54c5d84]"
+    },
+    {
+      "line": 156,
+      "text": "    +               !   : | + ! 1434 EspressoLight::espresso_plan::dispatch_task_on_compute_batch(std::shared_ptr<Espresso::abstract_batch> const&, std::shared_ptr<EspressoLight::plan_task_t> const&)  (in Espresso) + 700  [0x1a54bb5cc]"
+    },
+    {
+      "line": 157,
+      "text": "    +               !   : | + ! : 1434 Espresso::net::__forward(std::shared_ptr<Espresso::abstract_batch> const&, int, int)  (in Espresso) + 368  [0x1a544724c]"
+    },
+    {
+      "line": 158,
+      "text": "    +               !   : | + ! :   1433 Espresso::net_compiler_segment_based::__forward(std::shared_ptr<Espresso::abstract_batch> const&)  (in Espresso) + 1260  [0x1a5440ea8]"
+    },
+    {
+      "line": 159,
+      "text": "    +               !   : | + ! :   | 1430 Espresso::ANERuntimeEngine::compiler::__forward_segment(std::shared_ptr<Espresso::abstract_batch> const&, int, Espresso::net_compiler_segment_based::segment_t const&)  (in Espresso) + 2160  [0x1a59175fc]"
+    },
+    {
+      "line": 160,
+      "text": "    +               !   : | + ! :   | + 1430 -[_ANEInMemoryModel evaluateWithQoS:options:request:error:]  (in AppleNeuralEngine) + 408  [0x1a6fdfc38]"
+    },
+    {
+      "line": 161,
+      "text": "    +               !   : | + ! :   | +   1426 -[_ANEProgramForEvaluation processRequest:model:qos:qIndex:modelStringID:options:returnValue:error:]  (in AppleNeuralEngine) + 3484  [0x1a6fd1898]"
+    },
+    {
+      "line": 162,
+      "text": "    +               !   : | + ! :   | +   ! 1426 ANEServicesProgramProcessRequestDirect  (in ANEServices) + 1596  [0x1a5d64368]"
+    },
+    {
+      "line": 163,
+      "text": "    +               !   : | + ! :   | +   !   1422 ANE::ANERequestReceiver::ProgramProcessRequest(ANE::ANERequestReceiverRequest&, ANESharedEvents*, bool)  (in ANEServices) + 1356  [0x1a5d5de30]"
+    },
+    {
+      "line": 164,
+      "text": "    +               !   : | + ! :   | +   !   : 1421 ANE::ANEServicesDevice::ANE_ProgramSendRequest(ANEProgramRequestArgs*, unsigned int, bool, ANEReqCallbackData*)  (in ANEServices) + 316  [0x1a5d59cfc]"
+    },
+    {
+      "line": 165,
+      "text": "    +               !   : | + ! :   | +   !   : | 1421 IOConnectCallAsyncMethod  (in IOKit) + 224  [0x18bf117dc]"
+    }
+  ],
+  "probe_source": "tools/probe_vt_low_latency.m",
+  "source_sha256": "df72e2ec8acfb782cd5fd269217dfd6cc6ff1721e25a71990769561e0709ff61",
+  "command": "sample PID 8 1 -file research/local/2026-12-15-approaches/low-latency-sample.txt",
+  "build_command": "clang -fobjc-arc -Wno-deprecated-declarations -framework Foundation -framework VideoToolbox -framework CoreVideo -framework CoreMedia tools/probe_vt_low_latency.m -o research/local/2026-12-15-approaches/probe_vt_low_latency"
+}
