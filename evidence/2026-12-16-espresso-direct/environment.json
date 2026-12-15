@@ -1,0 +1,45 @@
+{
+ "inspection_date": "2026-12-16 (Asia/Manila local time; 2026-12-15 UTC)",
+ "os": "macOS 26.5 (25F71)",
+ "hardware": "Apple M4 Pro, Mac16,7",
+ "architecture": "arm64e system frameworks; tools built arm64",
+ "frameworks": {
+  "FRC": {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework",
+   "CFBundleVersion": "242",
+   "BuildVersion": "1679"
+  },
+  "Espresso": {
+   "path": "/System/Library/PrivateFrameworks/Espresso.framework",
+   "CFBundleVersion": "3525.1.1",
+   "BuildVersion": "600",
+   "ProjectName": "CVML_Espresso"
+  }
+ },
+ "compressor": {
+  "version": "5.0",
+  "build": "445222",
+  "note": "Not run in this experiment; its December 15 output movie is the comparison reference."
+ },
+ "toolchain": {
+  "clang": "Apple clang version 21.0.0 (clang-2100.3.27.1)",
+  "ffmpeg": "9.0.2",
+  "python": "3.15.2",
+  "numpy": "2.5.5 (local virtual environment, not in Git)"
+ },
+ "model_assets": {
+  "root": "~/.local/share/models/apple-compressor/frc",
+  "verification": "All 42 FRC manifest entries re-hashed on 2026-12-16: copies and installed sources match manifest SHA-256 values."
+ },
+ "built_tool_sha256": {
+  "espresso_run": "3b1a924e05774422a9eb641e43a0946482ea6ba549706b3da5408f6dd3da45b8",
+  "frc_interpolate": "9cfcf2db9621a2c9824c8c1caa1ba3f146fcffbcd7e6f416f8304d2177a84b06",
+  "libespresso_capture.dylib": "cdc334fa6daafc1a472af130652055cd86233c21297953b0a17f37ff65f4d552"
+ },
+ "build_commands": [
+  "clang -fobjc-arc -O2 -F/System/Library/PrivateFrameworks -framework Espresso -framework Foundation -framework CoreVideo tools/espresso_run.m -o espresso_run",
+  "clang -fobjc-arc -O2 -framework Foundation -framework CoreVideo -framework CoreMedia tools/frc_interpolate.m -o frc_interpolate",
+  "clang -dynamiclib -O2 -F/System/Library/PrivateFrameworks -framework Espresso -framework CoreVideo -framework CoreFoundation tools/espresso_capture.c -o libespresso_capture.dylib"
+ ],
+ "local_run_directory": "research/local/2026-12-16-espresso-direct (ignored by Git: captures, frames, binaries, replay outputs)"
+}

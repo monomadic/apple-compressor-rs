@@ -1,0 +1,163 @@
+{
+ "description": "tools/espresso_numpy.py (CPU, float32 accumulation, float16 rounding after each layer) versus the Neural Engine outputs FRC produced for the same captured inputs. Weights read from the copied .espresso.weights files.",
+ "numpy_version": "2.5.5",
+ "networks": [
+  {
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "capture_seq": 1,
+   "results": [
+    {
+     "blob": "level_1_feature",
+     "shape": [
+      16,
+      180,
+      320
+     ],
+     "max_abs_diff": 0.0078125,
+     "mean_abs_diff": 8.195673581212759e-05,
+     "ref_abs_max": 11.4453125,
+     "max_diff_relative_to_range": 0.0006825938471592963
+    },
+    {
+     "blob": "level_2_feature",
+     "shape": [
+      32,
+      90,
+      160
+     ],
+     "max_abs_diff": 0.01708984375,
+     "mean_abs_diff": 0.00032152552739717066,
+     "ref_abs_max": 5.40625,
+     "max_diff_relative_to_range": 0.0031611272133886814
+    },
+    {
+     "blob": "level_3_feature",
+     "shape": [
+      64,
+      45,
+      80
+     ],
+     "max_abs_diff": 0.0201416015625,
+     "mean_abs_diff": 0.0008421025122515857,
+     "ref_abs_max": 8.640625,
+     "max_diff_relative_to_range": 0.0023310352116823196
+    },
+    {
+     "blob": "level_4_feature",
+     "shape": [
+      96,
+      23,
+      40
+     ],
+     "max_abs_diff": 0.04296875,
+     "mean_abs_diff": 0.001778389560058713,
+     "ref_abs_max": 24.328125,
+     "max_diff_relative_to_range": 0.0017662170575931668
+    },
+    {
+     "blob": "level_5_feature",
+     "shape": [
+      128,
+      12,
+      20
+     ],
+     "max_abs_diff": 0.111328125,
+     "mean_abs_diff": 0.004514120984822512,
+     "ref_abs_max": 39.34375,
+     "max_diff_relative_to_range": 0.0028296266682446003
+    }
+   ]
+  },
+  {
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "capture_seq": 2,
+   "note": "input 1 unbound by FRC; zeros assumed",
+   "results": [
+    {
+     "blob": "86",
+     "shape": [
+      2,
+      12,
+      20
+     ],
+     "max_abs_diff": 0.00025177001953125,
+     "mean_abs_diff": 7.555422780569643e-05,
+     "ref_abs_max": 0.301025390625,
+     "max_diff_relative_to_range": 0.0008363747037947178
+    }
+   ]
+  },
+  {
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "capture_seq": 4,
+   "results": [
+    {
+     "blob": "86",
+     "shape": [
+      2,
+      23,
+      40
+     ],
+     "max_abs_diff": 0.0006103515625,
+     "mean_abs_diff": 9.723921539261937e-05,
+     "ref_abs_max": 0.437255859375,
+     "max_diff_relative_to_range": 0.0013958682538941503
+    }
+   ]
+  },
+  {
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "capture_seq": 6,
+   "results": [
+    {
+     "blob": "86",
+     "shape": [
+      2,
+      45,
+      80
+     ],
+     "max_abs_diff": 0.001220703125,
+     "mean_abs_diff": 0.00015773442282807082,
+     "ref_abs_max": 1.0322265625,
+     "max_diff_relative_to_range": 0.0011825922410935163
+    }
+   ]
+  },
+  {
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "capture_seq": 8,
+   "results": [
+    {
+     "blob": "83",
+     "shape": [
+      2,
+      90,
+      160
+     ],
+     "max_abs_diff": 0.00537109375,
+     "mean_abs_diff": 0.000537786865606904,
+     "ref_abs_max": 2.13671875,
+     "max_diff_relative_to_range": 0.0025137111078947783
+    }
+   ]
+  },
+  {
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "capture_seq": 10,
+   "results": [
+    {
+     "blob": "83",
+     "shape": [
+      2,
+      180,
+      320
+     ],
+     "max_abs_diff": 0.010009765625,
+     "mean_abs_diff": 0.0008043883717618883,
+     "ref_abs_max": 4.2578125,
+     "max_diff_relative_to_range": 0.0023509173188358545
+    }
+   ]
+  }
+ ]
+}

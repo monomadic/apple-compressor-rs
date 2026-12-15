@@ -1,0 +1,288 @@
+{
+ "engine": 10007,
+ "model_root": "~/.local/share/models/apple-compressor/frc",
+ "executions": [
+  {
+   "seq": 0,
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "model": "NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.52
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "level_1_feature",
+     "elements": 921600,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_2_feature",
+     "elements": 460800,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_3_feature",
+     "elements": 230400,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_4_feature",
+     "elements": 88320,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_5_feature",
+     "elements": 30720,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 1,
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "model": "NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.53
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "level_1_feature",
+     "elements": 921600,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_2_feature",
+     "elements": 460800,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_3_feature",
+     "elements": 230400,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_4_feature",
+     "elements": 88320,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "blob": "level_5_feature",
+     "elements": 30720,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 2,
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.31
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 480,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 3,
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.32
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 480,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.31
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 1840,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 5,
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.32
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 1840,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 6,
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.6
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 7200,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.59
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 7200,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.98
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 28800,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 9,
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    0.97
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 28800,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 10,
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    3.17
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 115200,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 11,
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    3.15
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 115200,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  },
+  {
+   "seq": 12,
+   "net": "synthesis_net_GridNet_pyrlite",
+   "model": "Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+   "returncode": 0,
+   "execute_ms": [
+    2.6
+   ],
+   "stderr_tail": [],
+   "outputs": [
+    {
+     "blob": "190",
+     "elements": 691200,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  }
+ ]
+}

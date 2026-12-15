@@ -21,6 +21,8 @@ The subsequent [December 15 runtime experiment](evidence/2026-12-15-midpoint/REP
 
 The [approach comparison](evidence/2026-12-15-approaches/REPORT.md) further identifies Compressor's learned GridNet synthesis versus the tested editing converter's flow-splatting synthesis, related motion-model structures with different weight storage, and a separate VideoProcessing path for low-latency interpolation. It includes resource-inspection tools and public API probes; it does not establish a quality or speed winner.
 
+The [direct Espresso experiment](evidence/2026-12-16-espresso-direct/REPORT.md) loads the copied FRC graphs without FRC.framework through the private Espresso API and reproduces FRC's network outputs bit for bit on the Neural Engine. It also rebuilds FRC's optical flow without the framework. GridNet runs only from its precompiled Neural Engine blob, and the construction of its inputs and its post-processing remain undecoded; pixel parity with Compressor is not established.
+
 ## Repository map
 
 | Path | Purpose |

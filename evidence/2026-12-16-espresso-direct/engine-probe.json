@@ -1,0 +1,583 @@
+{
+ "note": "Same replay with other engine numbers. rc -6 is espresso_network_bind_direct_cvpixelbuffer failing; rc -2 is espresso_plan_add_network failing for GridNet, which ships no .espresso.weights.",
+ "engine_0": [
+  {
+   "seq": 0,
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "model": "NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in input_image 640x1080 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "level_1_feature",
+     "elements": 921600,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_2_feature",
+     "elements": 460800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_3_feature",
+     "elements": 230400,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_4_feature",
+     "elements": 88320,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_5_feature",
+     "elements": 30720,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 1,
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "model": "NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in input_image 640x1080 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "level_1_feature",
+     "elements": 921600,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_2_feature",
+     "elements": 460800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_3_feature",
+     "elements": 230400,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_4_feature",
+     "elements": 88320,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_5_feature",
+     "elements": 30720,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 2,
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 20x1536 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 480,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 3,
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 20x1536 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 480,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 40x2208 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 1840,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 5,
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 40x2208 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 1840,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 6,
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 80x2880 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 7200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 80x2880 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 7200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 160x10350 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 28800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 9,
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 160x10350 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 28800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 10,
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 320x17820 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 115200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 11,
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 320x17820 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 115200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 12,
+   "net": "synthesis_net_GridNet_pyrlite",
+   "model": "Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+   "returncode": 3,
+   "execute_ms": [],
+   "stderr_tail": [
+    "add_network rc=-2"
+   ],
+   "outputs": [
+    {
+     "blob": "190",
+     "elements": 691200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  }
+ ],
+ "engine_5": [
+  {
+   "seq": 0,
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "model": "NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in input_image 640x1080 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "level_1_feature",
+     "elements": 921600,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_2_feature",
+     "elements": 460800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_3_feature",
+     "elements": 230400,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_4_feature",
+     "elements": 88320,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_5_feature",
+     "elements": 30720,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 1,
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "model": "NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in input_image 640x1080 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "level_1_feature",
+     "elements": 921600,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_2_feature",
+     "elements": 460800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_3_feature",
+     "elements": 230400,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_4_feature",
+     "elements": 88320,
+     "bit_identical": false,
+     "max_abs_diff": null
+    },
+    {
+     "blob": "level_5_feature",
+     "elements": 30720,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 2,
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 20x1536 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 480,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 3,
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 20x1536 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 480,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 40x2208 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 1840,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 5,
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 40x2208 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 1840,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 6,
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 80x2880 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 7200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 80x2880 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "86",
+     "elements": 7200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 160x10350 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 28800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 9,
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 160x10350 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 28800,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 10,
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 320x17820 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 115200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 11,
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "model": "NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "returncode": 5,
+   "execute_ms": [],
+   "stderr_tail": [
+    "bind in 0 320x17820 L00h rc=-6"
+   ],
+   "outputs": [
+    {
+     "blob": "83",
+     "elements": 115200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  },
+  {
+   "seq": 12,
+   "net": "synthesis_net_GridNet_pyrlite",
+   "model": "Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+   "returncode": 3,
+   "execute_ms": [],
+   "stderr_tail": [
+    "add_network rc=-2"
+   ],
+   "outputs": [
+    {
+     "blob": "190",
+     "elements": 691200,
+     "bit_identical": false,
+     "max_abs_diff": null
+    }
+   ]
+  }
+ ],
+ "gridnet_hwx_variant_test": {
+  "method": "Copy GridNet .net/.shape plus exactly one H*.espresso.hwx (+precompilation_info) into an empty directory; run espresso_run on the captured inputs.",
+  "result": {
+   "none": "plan_build rc=-1",
+   "H13": "plan_build rc=-1",
+   "H14": "plan_build rc=-1",
+   "H15": "plan_build rc=-1",
+   "H16": "executes; output bit-identical to FRC",
+   "H17": "plan_build rc=-1",
+   "H18": "plan_build rc=-1"
+  }
+ }
+}

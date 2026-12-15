@@ -1,0 +1,59 @@
+{
+ "description": "20 runs of tools/frc_interpolate.m per API on the same frame pair; MAE (16-bit units) against the first reference run of that API.",
+ "results": {
+  "split-batch": {
+   "runs": 20,
+   "distinct_outputs": 8,
+   "mae_vs_first_reference_run": [
+    0.124,
+    0.38,
+    0.094,
+    0.366,
+    0.124,
+    0.217,
+    3340.441,
+    0.124,
+    0.366,
+    0.217,
+    0.366,
+    0.217,
+    0.217,
+    0.286,
+    0.272,
+    0.272,
+    0.366,
+    0.124,
+    0.366,
+    0.366
+   ],
+   "gross_failures_mae_gt_100": 1
+  },
+  "interpolator": {
+   "runs": 20,
+   "distinct_outputs": 8,
+   "mae_vs_first_reference_run": [
+    0.0,
+    1.235,
+    1.235,
+    1.235,
+    0.789,
+    0.0,
+    0.0,
+    0.518,
+    1.235,
+    0.0,
+    1.307,
+    0.717,
+    0.789,
+    1.235,
+    0.518,
+    0.0,
+    0.518,
+    1.302,
+    1.103,
+    0.518
+   ],
+   "gross_failures_mae_gt_100": 0
+  }
+ }
+}

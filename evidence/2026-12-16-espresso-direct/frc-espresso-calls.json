@@ -1,0 +1,498 @@
+{
+ "source": "tools/espresso_capture.c interposed into tools/frc_interpolate.m (split-batch API, 640x360, timeScale 0.5)",
+ "create_context_calls": [
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  },
+  {
+   "engine": 10007,
+   "device": -1
+  }
+ ],
+ "add_network_calls": [
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  },
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  },
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  },
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  },
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  },
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  },
+  {
+   "path": "/System/Library/PrivateFrameworks/FRC.framework/Resources/Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+   "storage": "0x10010",
+   "rc": 0
+  }
+ ],
+ "executions": [
+  {
+   "seq": 0,
+   "via": "submit",
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "input_image",
+     "width": 640,
+     "height": 1080,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_1_feature",
+     "width": 320,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_2_feature",
+     "width": 160,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_3_feature",
+     "width": 80,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_4_feature",
+     "width": 40,
+     "height": 2208,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_5_feature",
+     "width": 20,
+     "height": 1536,
+     "format": "L00h"
+    }
+   ]
+  },
+  {
+   "seq": 1,
+   "via": "submit",
+   "net": "optical_flow_feature_extractor_pyrlite",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "input_image",
+     "width": 640,
+     "height": 1080,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_1_feature",
+     "width": 320,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_2_feature",
+     "width": 160,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_3_feature",
+     "width": 80,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_4_feature",
+     "width": 40,
+     "height": 2208,
+     "format": "L00h"
+    },
+    {
+     "blob": "level_5_feature",
+     "width": 20,
+     "height": 1536,
+     "format": "L00h"
+    }
+   ]
+  },
+  {
+   "seq": 2,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 20,
+     "height": 1536,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 20,
+     "height": 972,
+     "format": "L00h"
+    },
+    {
+     "blob": "86",
+     "width": 20,
+     "height": 12,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 3,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage5",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 20,
+     "height": 1536,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 20,
+     "height": 972,
+     "format": "L00h"
+    },
+    {
+     "blob": "86",
+     "width": 20,
+     "height": 12,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 40,
+     "height": 2208,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 40,
+     "height": 1863,
+     "format": "L00h"
+    },
+    {
+     "blob": "1",
+     "width": 40,
+     "height": 23,
+     "format": "2C0h"
+    },
+    {
+     "blob": "86",
+     "width": 40,
+     "height": 23,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 5,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage4",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 40,
+     "height": 2208,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 40,
+     "height": 1863,
+     "format": "L00h"
+    },
+    {
+     "blob": "1",
+     "width": 40,
+     "height": 23,
+     "format": "2C0h"
+    },
+    {
+     "blob": "86",
+     "width": 40,
+     "height": 23,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 6,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 80,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 80,
+     "height": 3645,
+     "format": "L00h"
+    },
+    {
+     "blob": "1",
+     "width": 80,
+     "height": 45,
+     "format": "2C0h"
+    },
+    {
+     "blob": "86",
+     "width": 80,
+     "height": 45,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage3",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 80,
+     "height": 2880,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 80,
+     "height": 3645,
+     "format": "L00h"
+    },
+    {
+     "blob": "1",
+     "width": 80,
+     "height": 45,
+     "format": "2C0h"
+    },
+    {
+     "blob": "86",
+     "width": 80,
+     "height": 45,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 160,
+     "height": 10350,
+     "format": "L00h"
+    },
+    {
+     "blob": "83",
+     "width": 160,
+     "height": 90,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 9,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage2",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 160,
+     "height": 10350,
+     "format": "L00h"
+    },
+    {
+     "blob": "83",
+     "width": 160,
+     "height": 90,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 10,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 320,
+     "height": 17820,
+     "format": "L00h"
+    },
+    {
+     "blob": "83",
+     "width": 320,
+     "height": 180,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 11,
+   "via": "submit",
+   "net": "optical_flow_estimation_pyrlite_stage1",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 320,
+     "height": 17820,
+     "format": "L00h"
+    },
+    {
+     "blob": "83",
+     "width": 320,
+     "height": 180,
+     "format": "2C0h"
+    }
+   ]
+  },
+  {
+   "seq": 12,
+   "via": "submit",
+   "net": "synthesis_net_GridNet_pyrlite",
+   "configuration": "landscape640x360",
+   "bindings": [
+    {
+     "blob": "0",
+     "width": 640,
+     "height": 1080,
+     "format": "L00h"
+    },
+    {
+     "blob": "1",
+     "width": 640,
+     "height": 1080,
+     "format": "L00h"
+    },
+    {
+     "blob": "2",
+     "width": 320,
+     "height": 540,
+     "format": "L00h"
+    },
+    {
+     "blob": "3",
+     "width": 320,
+     "height": 540,
+     "format": "L00h"
+    },
+    {
+     "blob": "4",
+     "width": 160,
+     "height": 270,
+     "format": "L00h"
+    },
+    {
+     "blob": "5",
+     "width": 160,
+     "height": 270,
+     "format": "L00h"
+    },
+    {
+     "blob": "190",
+     "width": 640,
+     "height": 1080,
+     "format": "L00h"
+    }
+   ]
+  }
+ ],
+ "format_notes": {
+  "L00h": "kCVPixelFormatType_OneComponent16Half; C channels stacked vertically (height = C x plane height)",
+  "2C0h": "kCVPixelFormatType_TwoComponent16Half; interleaved (x, y) flow"
+ }
+}

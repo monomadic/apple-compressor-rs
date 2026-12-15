@@ -1,0 +1,56 @@
+{
+ "reference": "research/local/2026-12-15-midpoint/compressor-2x-run1.mov.mov, output frame 11 (expected midpoint between source frames 5 and 6), decoded by FFmpeg to rgb48le",
+ "inputs": "source frames 5 and 6 of research/local/2026-12-15-midpoint/input.mov, decoded by FFmpeg to rgb48le, then converted to 64RGBAHalf",
+ "round_trip": "ffmpeg scale=out_color_matrix=bt709:out_range=tv, prores_ks profile 3, yuv422p10le, decoded back to rgb48le",
+ "midpoint": {
+  "Compressor run 2 frame 11": {
+   "mae_16bit": 0.0022641782407407406,
+   "psnr_db": 104.05721443302411,
+   "max_abs": 75
+  },
+  "FRC split-batch, raw RGBAHalf output": {
+   "mae_16bit": 306.28775028935183,
+   "psnr_db": 31.576939049556728,
+   "max_abs": 56875
+  },
+  "FRC split-batch after ProRes 422 HQ round trip": {
+   "mae_16bit": 294.5674146412037,
+   "psnr_db": 32.54902127832358,
+   "max_abs": 49443
+  },
+  "FRCFrameInterpolator after ProRes round trip": {
+   "mae_16bit": 512.6855483217593,
+   "psnr_db": 31.521579422086774,
+   "max_abs": 42620
+  },
+  "GridNet output, denormalized only, after ProRes round trip": {
+   "mae_16bit": 513.6805989583333,
+   "psnr_db": 31.521121068480102,
+   "max_abs": 42336
+  },
+  "50/50 blend of source frames after ProRes round trip": {
+   "mae_16bit": 710.4089785879629,
+   "psnr_db": 25.602153597222998,
+   "max_abs": 54031
+  }
+ },
+ "source_aligned_control": {
+  "Compressor frame 10 vs decoded source frame 5": {
+   "mae_16bit": 236.33863715277778,
+   "psnr_db": 32.35623354346854,
+   "max_abs": 27934
+  },
+  "Compressor frame 10 vs source frame 5 after ProRes round trip": {
+   "mae_16bit": 251.84188657407407,
+   "psnr_db": 32.37897613972023,
+   "max_abs": 27934
+  }
+ },
+ "hashes": {
+  "src5": "458b57788796f11bd37cdb96a716a265918809b9b29cde5e385ad9b81e8e5203",
+  "src6": "fac5ed206bd71af1d6d8e6594ab2a55380da191e1f9b3fcc7037f700d3795b30",
+  "cmp10": "05dec80f4a171f2fea8eb7f5891fefacc25f19ca0798f2f5f14f3f0f669f3c86",
+  "cmp11": "4be5fdb5abffa46c5897f6a1e7f864ac2038c7d189ae564a58afec21671ea50f",
+  "fb_1": "e87199ea502038677cf72fe5a224b4e5111c9b33007c34d5104bc117d7f94d5e"
+ }
+}

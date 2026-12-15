@@ -1,0 +1,29 @@
+{
+ "description": "tools/frc_flow_standalone.py (no FRC.framework) versus FRC flow for the same frames. Flow at 320x180, in 320x180 pixel units.",
+ "backends": {
+  "espresso": {
+   "forward": {
+    "endpoint_error_mean_px": 0.003350765211507678,
+    "endpoint_error_max_px": 0.033321451395750046,
+    "reference_flow_magnitude_max_px": 4.660868167877197
+   },
+   "backward": {
+    "endpoint_error_mean_px": 0.0031967470422387123,
+    "endpoint_error_max_px": 0.0546613372862339,
+    "reference_flow_magnitude_max_px": 4.653475284576416
+   }
+  },
+  "numpy": {
+   "forward": {
+    "endpoint_error_mean_px": 0.003959785681217909,
+    "endpoint_error_max_px": 0.037317607551813126,
+    "reference_flow_magnitude_max_px": 4.660868167877197
+   },
+   "backward": {
+    "endpoint_error_mean_px": 0.004201681353151798,
+    "endpoint_error_max_px": 0.043079160153865814,
+    "reference_flow_magnitude_max_px": 4.653475284576416
+   }
+  }
+ }
+}

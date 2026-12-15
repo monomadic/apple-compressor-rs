@@ -1,0 +1,119 @@
+{
+ "description": "Checks of tools/frc_glue.py against tensors FRC passed to its networks (forward pass unless noted).",
+ "checks": {
+  "normalization": [
+   {
+    "frame": 0,
+    "max_abs_diff": 0.001555890672958471,
+    "mean": 0.4939743554829339,
+    "std": 0.45863737657004505
+   },
+   {
+    "frame": 1,
+    "max_abs_diff": 0.0010019662072229263,
+    "mean": 0.4941954572973446,
+    "std": 0.4583450251461448
+   }
+  ],
+  "level5_correlation": {
+   "max_abs_diff": 0.14390945434570312,
+   "reference_abs_max": 42.59375
+  },
+  "flow_upsample_5_to_4": {
+   "max_abs_diff": 0.0001983642578125,
+   "reference_abs_max": 0.53759765625
+  },
+  "flow_upsample_4_to_3": {
+   "max_abs_diff": 0.000244140625,
+   "reference_abs_max": 0.83349609375
+  },
+  "level4_warped_correlation": {
+   "max_abs_diff": 0.035710515729665104,
+   "max_abs_diff_interior_5px": 0.035710515729665104,
+   "reference_abs_max": 14.1328125
+  },
+  "level2_packed_input": {
+   "layout": "feature(32) | correlation(81) | upsampled flow(2), planar",
+   "feature_max_abs_diff": 0.0,
+   "correlation_max_abs_diff": 0.004183529509606543,
+   "flow_max_abs_diff": 0.00048828125
+  },
+  "final_flow_equals_stage1_output": {
+   "forward_max_abs_diff": 0.0,
+   "backward_max_abs_diff": 0.0
+  },
+  "gridnet_output_vs_final_frame": {
+   "least_squares_fit": "final = 0.4584 * out + 0.4944",
+   "mean_abs_residual_0_to_1": 0.008254025357445002,
+   "interpretation": "GridNet output is approximately the normalized midpoint image; FRC filtering/blending and denormalization follow (not decoded)."
+  },
+  "gridnet_inputs": [
+   {
+    "blob": "0",
+    "shape": [
+     3,
+     360,
+     640
+    ],
+    "min": -1.2841796875,
+    "max": 1.3701171875,
+    "exact_zero_fraction": 0.04662037037037037
+   },
+   {
+    "blob": "1",
+    "shape": [
+     3,
+     360,
+     640
+    ],
+    "min": -1.3818359375,
+    "max": 1.306640625,
+    "exact_zero_fraction": 0.6113961226851852
+   },
+   {
+    "blob": "2",
+    "shape": [
+     3,
+     180,
+     320
+    ],
+    "min": -1.01171875,
+    "max": 1.03515625,
+    "exact_zero_fraction": 0.47737268518518516
+   },
+   {
+    "blob": "3",
+    "shape": [
+     3,
+     180,
+     320
+    ],
+    "min": -1.185546875,
+    "max": 1.0859375,
+    "exact_zero_fraction": 0.4996412037037037
+   },
+   {
+    "blob": "4",
+    "shape": [
+     3,
+     90,
+     160
+    ],
+    "min": -1.0771484375,
+    "max": 1.103515625,
+    "exact_zero_fraction": 0.0
+   },
+   {
+    "blob": "5",
+    "shape": [
+     3,
+     90,
+     160
+    ],
+    "min": -1.078125,
+    "max": 1.103515625,
+    "exact_zero_fraction": 0.0
+   }
+  ]
+ }
+}
