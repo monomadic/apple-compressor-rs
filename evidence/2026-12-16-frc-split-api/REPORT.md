@@ -40,11 +40,11 @@ Times are medians of the 2nd–5th repetitions of one pair in one process (`FRC_
 
 `crates/frc` (objc2) drives the same calls as `frc_interpolate.m split-batch`. Its `frc-interp` CLI was run five times per call against the median of 60 runs of the Objective-C harness: MAE 0.000–0.242 for the batch call and 0.000–0.148 for the single-destination call, within the harness's own run-to-run spread (≤ 0.42). Debug builds pass objc2's runtime encoding checks for every message sent.
 
-## Abner plugin (`crates/abner-frc`)
+## Abner plugin (`crates/abner-apple-frc`)
 
 - **Static frames:** on a solid red frame interpolated with itself, FRC changes three pixels in the top-left corner (by up to about 5,000/65,535) and leaves the rest unchanged. This was seen at 130×66, 201×113 and 256×144.
 - **Noise:** on Abner's `--check-processor` probe (64×64 pseudo-noise frames), FRC's output is far from the 50/50 blend even in 16×16 block means (0.045–0.057 against 0.0008 between the sources), but it reproduces from run to run. The plugin's guard therefore retries a suspect pair once and fails only when the result does not reproduce.
-- **Composition:** linked as `~/src/abner/plugins/apple-frc` and built with `cargo build-with-plugins --release` and `--cli --release`. `--check-processor apple.frc` passes for retime 2x (8 frames at 1/48), leave-one-out, in-between 0.25 and retime 60 (10 frames at 1/60). Running the composed binaries needed `DYLD_LIBRARY_PATH` for another linked plugin's MLX runtime. That is unrelated to this plugin.
+- **Composition:** linked as `~/src/abner/plugins/apple-frc` (crate and link renamed `abner-apple-frc` on 2026-12-17) and built with `cargo build-with-plugins --release` and `--cli --release`. `--check-processor apple.frc` passes for retime 2x (8 frames at 1/48), leave-one-out, in-between 0.25 and retime 60 (10 frames at 1/60). Running the composed binaries needed `DYLD_LIBRARY_PATH` for another linked plugin's MLX runtime. That is unrelated to this plugin.
 - **Export:** a 3 s 1920×1080 24 fps ProRes 422 HQ `testsrc2` clip exported at 2x through `abner-process run --processor apple.frc` (settings `{"mode":"retime","target":"2x"}`) gave 144 frames at 48 fps in 10.5 s wall time, including model start-up, decoding and ProRes encoding. No frame triggered the guard. Every source-aligned output frame differs from the decoded source by MAE 0.80–0.86, the cost of the ProRes re-encode (the plugin passes them through bit for bit). Sampled interpolated frames sit at MAE 519–789 from the 50/50 blend, against 955–1366 between their sources, and look correct on inspection.
 
 ## Reproduce

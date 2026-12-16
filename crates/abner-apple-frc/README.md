@@ -1,4 +1,4 @@
-# abner-frc: Apple FRC interpolation for Abner
+# abner-apple-frc: Apple FRC interpolation for Abner
 
 Abner processor `apple.frc` (category Interpolation). It runs Apple's FRC frame interpolation, the engine behind Compressor's "Best (Machine Learning)" retiming, through the `FRC.framework` that ships with macOS, using this repository's [`frc`](../frc) crate. No Apple code or model is bundled or copied.
 
@@ -16,7 +16,7 @@ Requires macOS on Apple silicon; verified on macOS 26.5 (25F71). If FRC's privat
 Abner keeps external processors out of its repository: link this crate into Abner's gitignored `plugins/` directory and build the composed launcher.
 
 ```sh
-ln -s ../../apple-compressor-rs/crates/abner-frc ~/src/abner/plugins/apple-frc
+ln -s ../../apple-compressor-rs/crates/abner-apple-frc ~/src/abner/plugins/abner-apple-frc
 cd ~/src/abner
 cargo build-with-plugins --release
 target/release/abner-with-plugins --check-processor apple.frc '{}'
@@ -27,8 +27,8 @@ The crate depends on `abner-processor-api` by path (`../../../abner/crates/proce
 ## Test
 
 ```sh
-cargo test --release --manifest-path crates/abner-frc/Cargo.toml
-cargo clippy --all-targets --manifest-path crates/abner-frc/Cargo.toml -- -D warnings
+cargo test --release --manifest-path crates/abner-apple-frc/Cargo.toml
+cargo clippy --all-targets --manifest-path crates/abner-apple-frc/Cargo.toml -- -D warnings
 ```
 
 The tests run FRC on the GPU and Neural Engine. FRC logs its frame statistics through NSLog to stderr; that noise is expected.

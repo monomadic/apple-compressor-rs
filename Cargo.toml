@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/frc"]
 # The Abner adapter is its own package (like Abner's other external processors) so this
 # workspace builds without an Abner checkout.
-exclude = ["crates/abner-frc"]
+exclude = ["crates/abner-apple-frc"]
 
 [workspace.package]
 edition = "2024"

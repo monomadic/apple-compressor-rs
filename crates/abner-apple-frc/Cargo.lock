@@ -3,7 +3,7 @@
 version = 4
 
 [[package]]
-name = "abner-frc"
+name = "abner-apple-frc"
 version = "0.1.0"
 dependencies = [
  "abner-processor-api",
