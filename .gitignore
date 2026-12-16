@@ -7,3 +7,4 @@
 !/models/apple-compressor/manifest.json
 /research/local/
 __pycache__/
+target/

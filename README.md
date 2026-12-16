@@ -2,7 +2,7 @@
 
 Research into Apple Compressor's machine-learning frame interpolation and the macOS frameworks and model assets behind it.
 
-This repository currently contains research notes, inspection evidence, comparison tools, and a model inventory. There is no Rust crate or standalone interpolation implementation yet.
+This repository contains research notes, inspection evidence, comparison tools, a model inventory, and [`crates/frc`](crates/frc), a Rust crate that drives macOS's own FRC.framework interpolator (optical flow + synthesis) through objc2. The crate bundles no Apple code or models; it loads the framework that ships with macOS. `cargo build --release -p frc` builds it and its `frc-interp` parity CLI. It is verified on macOS 26.5 (25F71) only.
 
 The repository now includes a Python [movie comparison tool](tools/compare_movies.py). It analyzes existing renders using FFmpeg/ffprobe; it does not implement interpolation. See the [first runtime experiment](evidence/2026-12-15-midpoint/REPORT.md) for reproduction commands and results.
 
@@ -77,4 +77,4 @@ The unrelated Wan/MLX video-generation experiment has moved to `~/src/wan22-mlx`
 
 ## Continuing the work
 
-The next research steps are capturing Compressor's frame-buffer formats and synthesis phases, explaining the source-aligned pixel differences, and identifying the selected model variants. Initial runtime traces and movie comparisons are recorded in the December report. Standalone inference and a Rust interface remain future implementation work. Record new findings with the inspected software versions, commands, and evidence, and distinguish observations from hypotheses.
+The next research steps are capturing Compressor's frame-buffer formats and synthesis phases, explaining the source-aligned pixel differences, and identifying the selected model variants. Initial runtime traces and movie comparisons are recorded in the December report. A Rust interface to FRC.framework now exists (`crates/frc`, see the [split API report](evidence/2026-12-16-frc-split-api/REPORT.md)); framework-free inference remains research work. Record new findings with the inspected software versions, commands, and evidence, and distinguish observations from hypotheses.
