@@ -1,0 +1,23 @@
+[package]
+name = "abner-frc"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Abner processor `apple.frc`: frame interpolation through macOS's own FRC.framework"
+
+[package.metadata.abner-processor]
+api = 2
+id = "apple.frc"
+
+[dependencies]
+# The local Abner checkout (sibling of this repository). Abner's composer patches the
+# processor API to the same path, so host and adapter share one set of types.
+abner-processor-api = { path = "../../../abner/crates/processor-api" }
+frc = { path = "../frc" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1"
+
+# Its own package, like Abner's other external processors: not part of this repository's
+# workspace, so the workspace builds without an Abner checkout.
+[workspace]

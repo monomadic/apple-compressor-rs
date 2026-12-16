@@ -1,0 +1,34 @@
+# abner-frc: Apple FRC interpolation for Abner
+
+Abner processor `apple.frc` (category Interpolation). It runs Apple's FRC frame interpolation, the engine behind Compressor's "Best (Machine Learning)" retiming, through the `FRC.framework` that ships with macOS, using this repository's [`frc`](../frc) crate. No Apple code or model is bundled or copied.
+
+- **Modes:** `retime` (the default: 2x/3x/4x or 24/25/29.97/30/50/59.94/60/120 fps, with rational grid scheduling), `leave-one-out` and `in-between` (`phase` 0.05–0.95). The scheduling is forked from Abner's RIFE Metal adapter.
+- **Formats:** negotiates unclipped RGB float32 (preferred) or legacy RGB16. Frames that land on a source timestamp are returned bit-exact. FRC itself works in float16 and clips nothing.
+- **Work per pair:** one forward/backward flow estimate per source pair, then every phase needed between that pair in one synthesis call. The second frame's converted buffer is reused as the next pair's first.
+- **State:** FRC's synthesizer filters temporally across pairs. `reset` (between Abner's preview renders and export ranges) creates a new one, so unrelated sequences start from the same state. Output is not bit-deterministic (≈ MAE 0.4/65535 run to run).
+- **Guard:** if an output is further from the 50/50 blend of its sources than the sources are from each other plus 0.02, the synthesizer is recreated and the pair retried once; a second failure ends the job with an error instead of emitting the frame.
+- **Sizes:** 16..8192 on each side. Portrait frames are transposed for FRC and back, and odd sizes are cropped from FRC's padded output (see [the size map](../../evidence/2026-12-16-frc-split-api/REPORT.md)).
+
+Requires macOS on Apple silicon; verified on macOS 26.5 (25F71). If FRC's private classes change, session creation fails with an error naming the macOS build.
+
+## Compose into Abner
+
+Abner keeps external processors out of its repository: link this crate into Abner's gitignored `plugins/` directory and build the composed launcher.
+
+```sh
+ln -s ../../apple-compressor-rs/crates/abner-frc ~/src/abner/plugins/apple-frc
+cd ~/src/abner
+cargo build-with-plugins --release
+target/release/abner-with-plugins --check-processor apple.frc '{}'
+```
+
+The crate depends on `abner-processor-api` by path (`../../../abner/crates/processor-api`), so it expects the two checkouts side by side.
+
+## Test
+
+```sh
+cargo test --release --manifest-path crates/abner-frc/Cargo.toml
+cargo clippy --all-targets --manifest-path crates/abner-frc/Cargo.toml -- -D warnings
+```
+
+The tests run FRC on the GPU and Neural Engine. FRC logs its frame statistics through NSLog to stderr; that noise is expected.
