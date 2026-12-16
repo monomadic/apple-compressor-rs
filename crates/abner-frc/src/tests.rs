@@ -572,14 +572,47 @@ fn float_source_frames_pass_through_bit_exact() {
 
 #[test]
 fn gross_guard_flags_broken_frames_only() {
+    let g = |o: &[f32], a: &[f32], b: &[f32]| gross(o, a, b, 100, 10);
     let a = vec![0.2f32; 3000];
     let b = vec![0.4f32; 3000];
-    assert!(!gross(&vec![0.3; 3000], &a, &b));
-    assert!(
-        !gross(&a, &a, &b),
-        "either source is a plausible in-between"
-    );
-    assert!(gross(&vec![0.9; 3000], &a, &b), "far from both");
-    assert!(gross(&vec![f32::NAN; 3000], &a, &b));
-    assert!(!gross(&a, &a, &a));
+    assert!(!g(&vec![0.3; 3000], &a, &b));
+    assert!(!g(&a, &a, &b), "either source is a plausible in-between");
+    assert!(g(&vec![0.9; 3000], &a, &b), "far from both");
+    assert!(g(&vec![f32::NAN; 3000], &a, &b));
+    assert!(!g(&a, &a, &a));
+    // Fine noise that the output smooths away is not a failure (Abner's probe frames).
+    let noise: Vec<f32> = (0..3000)
+        .map(|n| ((n * 7919) % 65536) as f32 / 65535.0)
+        .collect();
+    let smooth = vec![noise.iter().sum::<f32>() / 3000.0; 3000];
+    assert!(!g(&smooth, &noise, &noise));
+    // A colour shift across the frame is.
+    let shifted: Vec<f32> = noise.iter().map(|v| v + 0.1).collect();
+    assert!(g(&shifted, &noise, &noise));
+}
+#[test]
+fn hard_noise_content_is_emitted_not_rejected() {
+    // Abner's --check-processor probe: 64x64 pseudo-noise frames. FRC's answer for them is
+    // far from the blend at low frequency but reproducible, so the guard must accept it.
+    let mut s = Interpolate
+        .create(64, 64, &serde_json::json!({"mode":"retime","target":"2x"}))
+        .unwrap();
+    s.configure_input_rate([24, 1]).unwrap();
+    let mut out = vec![];
+    for i in 0..4usize {
+        let pixels = (0..64 * 64 * 3)
+            .map(|n| ((n * 7919 + i * 31) % 65536) as u16)
+            .collect();
+        let f = Frame {
+            width: 64,
+            height: 64,
+            pixels,
+            pts: i as i64,
+            duration: 1,
+            time_base: [1, 24],
+        };
+        out.extend(s.process(f).unwrap());
+    }
+    out.extend(s.finish().unwrap());
+    assert_eq!(out.len(), 8);
 }

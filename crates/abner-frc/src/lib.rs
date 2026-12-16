@@ -377,12 +377,26 @@ impl Factory for Interpolate {
 // ---------------------------------------------------------------------------------------
 // Inference
 
-/// An output is "grossly wrong" when it is further from the 50/50 blend of its sources
-/// than the sources are from each other, by more than this (0..1 units, ~1300/65535).
-/// A real in-between sits on average about half the source difference from the blend
-/// (FRC: 585 vs 1175 on the December 16 test pair); the failure the December 16 report
-/// recorded broke colours across the frame.
+/// An output is suspect when, at low frequency, it is further from the 50/50
+/// blend of its sources than the sources are from each other, by more than this
+/// (0..1 units, ~1300/65535). Comparing 16×16 block means ignores fine texture and noise,
+/// which FRC legitimately smooths (a per-pixel test rejected noise frames), and still
+/// catches what the December 16 report recorded: colours broken across the frame.
 const GROSS_MARGIN: f32 = 0.02;
+const GROSS_BLOCK: usize = 16;
+/// Two FRC runs of one pair agree within this mean absolute difference (0..1 units,
+/// ~130/65535): run-to-run spread is ≤ 0.42/65535 and the synthesizer's temporal state
+/// moves a frame by ~12/65535 (evidence/2026-12-16-frc-split-api).
+const REPEAT_TOLERANCE: f32 = 0.002;
+
+fn mean_abs(a: &[f32], b: &[f32]) -> f32 {
+    let sum: f64 = a
+        .par_iter()
+        .zip(b)
+        .map(|(x, y)| f64::from((x - y).abs()))
+        .sum();
+    (sum / a.len().max(1) as f64) as f32
+}
 
 struct Engine {
     frc: frc::Frc,
@@ -395,6 +409,22 @@ impl Engine {
             frc: frc::Frc::new(w, h)?,
             cached: None,
         })
+    }
+    fn estimate_and_synthesize(
+        &mut self,
+        a: &frc::Image,
+        b: &frc::Image,
+        phases: &[f32],
+        step: &dyn Fn(&str),
+    ) -> Result<Vec<Arc<Vec<f32>>>> {
+        step("Estimating motion");
+        let flows = self.frc.estimate(a, b)?;
+        step("Synthesizing frames");
+        let frames = self.frc.synthesize_many(&flows, a, b, phases)?;
+        Ok(frames
+            .iter()
+            .map(|f| f.read_rgb_f32().map(Arc::new))
+            .collect::<frc::Result<Vec<_>>>()?)
     }
     fn reset(&mut self) -> Result<()> {
         self.cached = None;
@@ -420,55 +450,81 @@ impl Engine {
             _ => self.image(a)?,
         };
         let ib = self.image(b)?;
-        let mut retried = false;
-        let out = loop {
-            step("Estimating motion");
-            let flows = self.frc.estimate(&ia, &ib)?;
-            step("Synthesizing frames");
-            let frames = self.frc.synthesize_many(&flows, &ia, &ib, phases)?;
-            let pixels = frames
-                .iter()
-                .map(|f| f.read_rgb_f32().map(Arc::new))
-                .collect::<frc::Result<Vec<_>>>()?;
-            match pixels.iter().position(|p| gross(p, &a.pixels, &b.pixels)) {
-                None => break pixels,
-                Some(i) if !retried => {
-                    // Start the synthesizer over and try once more.
-                    eprintln!(
-                        "apple.frc: frame at phase {} between pts {} and {} looked broken; retrying",
-                        phases[i], a.pts, b.pts
-                    );
-                    retried = true;
-                    self.frc.reset()?;
+        let suspect = |p: &[f32]| gross(p, &a.pixels, &b.pixels, a.width, a.height);
+        let mut out = self.estimate_and_synthesize(&ia, &ib, phases, step)?;
+        if out.iter().any(|p| suspect(p)) {
+            // A suspicious frame is either a transient FRC failure (the December 16
+            // report's broken frame did not recur) or FRC's real answer for content it
+            // handles badly (pure noise, for example). Run the pair again on a fresh
+            // synthesizer: a transient failure does not reproduce, a real answer does.
+            self.frc.reset()?;
+            let again = self.estimate_and_synthesize(&ia, &ib, phases, step)?;
+            for (k, (first, second)) in out.iter_mut().zip(again).enumerate() {
+                if !suspect(first) {
+                    continue;
                 }
-                Some(i) => {
+                let stable = mean_abs(first, &second) <= REPEAT_TOLERANCE;
+                if !stable && suspect(&second) {
                     return Err(format!(
-                        "Apple FRC produced a broken frame twice (phase {} between pts {} and {}); \
-                         stopping rather than emitting it",
-                        phases[i], a.pts, b.pts
+                        "Apple FRC produced an unstable, broken-looking frame twice (phase {} \
+                         between pts {} and {}); stopping rather than emitting it",
+                        phases[k], a.pts, b.pts
                     ));
                 }
+                if !stable {
+                    eprintln!(
+                        "apple.frc: discarded a broken frame (phase {} between pts {} and {}); \
+                         re-synthesized it",
+                        phases[k], a.pts, b.pts
+                    );
+                }
+                *first = second;
             }
-        };
+        }
         self.cached = Some((b.pts, b.time_base, ib));
         Ok(out)
     }
 }
 
-/// Mean absolute differences on a sparse sample: |out − blend| against |a − b|.
-fn gross(out: &[f32], a: &[f32], b: &[f32]) -> bool {
-    let (mut to_blend, mut between, mut n) = (0f64, 0f64, 0usize);
-    // Every 7th sample cycles through the channels and covers the frame evenly.
-    for i in (0..out.len().min(a.len()).min(b.len())).step_by(7) {
-        let o = out[i];
-        if !o.is_finite() {
-            return true;
-        }
-        to_blend += f64::from((o - 0.5 * (a[i] + b[i])).abs());
-        between += f64::from((a[i] - b[i]).abs());
-        n += 1;
+/// Per-channel means of `GROSS_BLOCK`-square blocks of a packed RGB frame.
+fn block_means(p: &[f32], w: usize, h: usize) -> Vec<f32> {
+    let (bw, bh) = (w.div_ceil(GROSS_BLOCK), h.div_ceil(GROSS_BLOCK));
+    (0..bh)
+        .into_par_iter()
+        .flat_map_iter(|by| {
+            let mut sums = vec![0f64; bw * 3];
+            let mut counts = vec![0usize; bw];
+            for y in by * GROSS_BLOCK..((by + 1) * GROSS_BLOCK).min(h) {
+                for x in 0..w {
+                    let (bx, i) = (x / GROSS_BLOCK, (y * w + x) * 3);
+                    counts[bx] += 1;
+                    for c in 0..3 {
+                        sums[bx * 3 + c] += f64::from(p[i + c]);
+                    }
+                }
+            }
+            (0..bw * 3).map(move |k| (sums[k] / counts[k / 3] as f64) as f32)
+        })
+        .collect()
+}
+
+/// Whether `out` is a broken in-between of `a` and `b` (see [`GROSS_MARGIN`]).
+fn gross(out: &[f32], a: &[f32], b: &[f32], w: usize, h: usize) -> bool {
+    if out.len() != w * h * 3 || out.iter().any(|v| !v.is_finite()) {
+        return true;
     }
-    n > 0 && to_blend / n as f64 > between / n as f64 + f64::from(GROSS_MARGIN)
+    let (o, a, b) = (
+        block_means(out, w, h),
+        block_means(a, w, h),
+        block_means(b, w, h),
+    );
+    let (mut to_blend, mut between) = (0f64, 0f64);
+    for i in 0..o.len() {
+        to_blend += f64::from((o[i] - 0.5 * (a[i] + b[i])).abs());
+        between += f64::from((a[i] - b[i]).abs());
+    }
+    let n = o.len().max(1) as f64;
+    to_blend / n > between / n + f64::from(GROSS_MARGIN)
 }
 
 // ---------------------------------------------------------------------------------------
