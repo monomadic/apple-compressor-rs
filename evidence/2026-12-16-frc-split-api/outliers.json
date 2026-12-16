@@ -1,0 +1,29 @@
+{
+ "base": {
+  "runs": 200,
+  "distinct": 14,
+  "max_small": 0.418,
+  "outliers": [],
+  "median_mae_vs_blend": 585.02,
+  "outlier_mae_vs_blend": [],
+  "setup": "frc_interpolate.m (rebuilt from HEAD) split-batch, 200 sequential cold processes"
+ },
+ "parall": {
+  "runs": 200,
+  "distinct": 13,
+  "max_small": 0.384,
+  "outliers": [],
+  "median_mae_vs_blend": 585.02,
+  "outlier_mae_vs_blend": [],
+  "setup": "same binary, 4 concurrent loops x 50 cold processes (GPU/ANE contention)"
+ },
+ "oldbin": {
+  "runs": 100,
+  "distinct": 13,
+  "max_small": 0.388,
+  "outliers": [],
+  "median_mae_vs_blend": 585.02,
+  "outlier_mae_vs_blend": [],
+  "setup": "the December 16 binary from research/local, 100 sequential cold processes"
+ }
+}

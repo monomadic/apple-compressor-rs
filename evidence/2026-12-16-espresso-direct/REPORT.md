@@ -89,7 +89,7 @@ FRC synthesis outside Compressor is not bit-deterministic ([repeatability.json](
 - `split-batch` gave 8 distinct outputs, mostly within MAE 0.4 (at most 64/65535, about two float16 steps). One run produced a badly wrong frame (MAE 3340; colours and moving objects broken).
 - `FRCFrameInterpolator` gave 8 distinct outputs, all within MAE 1.3.
 
-Compressor's own repeat run also differed slightly at midpoints but not at source frames (December 15: MAE 0.41). That fits order-dependent GPU splatting. This is an inference. The one gross failure is unexplained and may be a synchronization error in this harness. The first `split` version, without `waitForCompletion`, also produced nondeterministic flows; the recorded runs use the corrected configuration. The standalone Espresso network replays themselves were deterministic.
+Compressor's own repeat run also differed slightly at midpoints but not at source frames (December 15: MAE 0.41). That fits order-dependent GPU splatting. This is an inference. The one gross failure is unexplained and may be a synchronization error in this harness. (Follow-up, same day: the failure did not recur in 1,500 runs, including this exact binary; see [FRC split API](../2026-12-16-frc-split-api/REPORT.md). Its cause remains unidentified.) The first `split` version, without `waitForCompletion`, also produced nondeterministic flows; the recorded runs use the corrected configuration. The standalone Espresso network replays themselves were deterministic.
 
 ## What this means for a standalone interpolator
 

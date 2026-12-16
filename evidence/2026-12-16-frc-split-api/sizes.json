@@ -1,0 +1,146 @@
+[
+ {
+  "size": "640x360",
+  "usage": 9,
+  "flow": [
+   320,
+   180
+  ],
+  "init_s": 0.501,
+  "estimate_ms_median": 13.75,
+  "pair_ms_median": 19.0,
+  "peak_memory_footprint_mb": 385,
+  "max_rss_mb": 52,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 585.3,
+  "mae_a_b": 1174.7
+ },
+ {
+  "size": "1280x720",
+  "usage": 6,
+  "flow": [
+   640,
+   360
+  ],
+  "init_s": 0.502,
+  "estimate_ms_median": 37.849999999999994,
+  "pair_ms_median": 44.6,
+  "peak_memory_footprint_mb": 1042,
+  "max_rss_mb": 86,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 481.3,
+  "mae_a_b": 1158.9
+ },
+ {
+  "size": "1001x563",
+  "usage": 6,
+  "flow": [
+   640,
+   360
+  ],
+  "init_s": 0.565,
+  "estimate_ms_median": 38.75,
+  "pair_ms_median": 46.5,
+  "peak_memory_footprint_mb": 1032,
+  "max_rss_mb": 71,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 472.2,
+  "mae_a_b": 1158.5
+ },
+ {
+  "size": "1920x1080",
+  "usage": 4,
+  "flow": [
+   960,
+   540
+  ],
+  "init_s": 0.371,
+  "estimate_ms_median": 23.299999999999997,
+  "pair_ms_median": 33.35,
+  "peak_memory_footprint_mb": 914,
+  "max_rss_mb": 138,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 494.2,
+  "mae_a_b": 1158.3
+ },
+ {
+  "size": "1080x1920",
+  "usage": 4,
+  "flow": [
+   960,
+   540
+  ],
+  "init_s": 0.553,
+  "estimate_ms_median": 23.9,
+  "pair_ms_median": 33.25,
+  "peak_memory_footprint_mb": 914,
+  "max_rss_mb": 138,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 503.8,
+  "mae_a_b": 1158.6
+ },
+ {
+  "size": "2560x1440",
+  "usage": 13,
+  "flow": [
+   1920,
+   1080
+  ],
+  "init_s": 0.77,
+  "estimate_ms_median": 83.3,
+  "pair_ms_median": 117.2,
+  "peak_memory_footprint_mb": 3157,
+  "max_rss_mb": 228,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 490.5,
+  "mae_a_b": 1158.8
+ },
+ {
+  "size": "3840x2160",
+  "usage": 13,
+  "flow": [
+   1920,
+   1080
+  ],
+  "init_s": 0.822,
+  "estimate_ms_median": 84.35,
+  "pair_ms_median": 119.4,
+  "peak_memory_footprint_mb": 3312,
+  "max_rss_mb": 425,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 481.0,
+  "mae_a_b": 1158.7
+ },
+ {
+  "size": "4096x2160",
+  "usage": 15,
+  "flow": [
+   2048,
+   1080
+  ],
+  "init_s": 0.813,
+  "estimate_ms_median": 90.15,
+  "pair_ms_median": 130.45,
+  "peak_memory_footprint_mb": 3474,
+  "max_rss_mb": 450,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 481.2,
+  "mae_a_b": 1158.7
+ },
+ {
+  "size": "7680x4320",
+  "usage": 18,
+  "flow": [
+   3840,
+   2160
+  ],
+  "init_s": 0.742,
+  "estimate_ms_median": 99.94999999999999,
+  "pair_ms_median": 262.9,
+  "peak_memory_footprint_mb": 6587,
+  "max_rss_mb": 1565,
+  "output_bytes_ok": true,
+  "mae_vs_blend": 475.0,
+  "mae_a_b": 1158.7
+ }
+]
