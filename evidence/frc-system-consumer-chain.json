@@ -1,0 +1,59 @@
+{
+  "VideoToolbox": {
+    "-linked_dylibs": [],
+    "-imports": [],
+    "-dlopens": [
+      "        [dlopen] /System/Library/PrivateFrameworks/VideoEffect.framework/VideoEffect"
+    ],
+    "strings": [
+      "0x192A517B6 \"/System/Library/PrivateFrameworks/VideoEffect.framework/VideoEffect\"",
+      "0x192A5182D \"VEFrameProcessor\"",
+      "0x192A53560 \"VEFrameRateConversionConfiguration\"",
+      "0x192A53580 \"VEFrameRateConversionParameters\""
+    ]
+  },
+  "VideoEffect": {
+    "-linked_dylibs": [
+      "/System/Library/PrivateFrameworks/VideoEffect.framework/Versions/A/VideoEffect [arm64e]:",
+      "        weak-link        /System/Library/PrivateFrameworks/DeepVideoProcessingCore.framework/Versions/A/DeepVideoProcessingCore"
+    ],
+    "-imports": [
+      "/System/Library/PrivateFrameworks/VideoEffect.framework/Versions/A/VideoEffect [arm64e]:",
+      "      _OBJC_CLASS_$_DVPFrame [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPFrameOpticalFlow [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPFrameRateConversionConfiguration [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPFrameRateConversionParameters [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPLensFlareMitigationConfiguration [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPLensFlareMitigationParameters [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPMotionBlurConfiguration [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPMotionBlurParameters [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPOpticalFlowConfiguration [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPOpticalFlowParameters [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPSuperResolutionConfiguration [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_DVPSuperResolutionParameters [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_FRCProcessor [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_OpticalFlowProcessor [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_VDGProcessor [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_VSAProcessor [weak-import] (from DeepVideoProcessingCore)",
+      "      _OBJC_CLASS_$_VSRProcessor [weak-import] (from DeepVideoProcessingCore)"
+    ],
+    "-dlopens": [
+      "/System/Library/PrivateFrameworks/VideoEffect.framework/Versions/A/VideoEffect [arm64e]:"
+    ]
+  },
+  "DeepVideoProcessingCore": {
+    "-linked_dylibs": [
+      "/System/Library/PrivateFrameworks/DeepVideoProcessingCore.framework/Versions/A/DeepVideoProcessingCore [arm64e]:",
+      "                         /System/Library/PrivateFrameworks/FRC.framework/Versions/A/FRC"
+    ],
+    "-imports": [
+      "/System/Library/PrivateFrameworks/DeepVideoProcessingCore.framework/Versions/A/DeepVideoProcessingCore [arm64e]:",
+      "      _OBJC_CLASS_$_FRCFrameSynthesizer  (from FRC)",
+      "      _OBJC_CLASS_$_FRCOpticalFlowEstimator  (from FRC)",
+      "      _OBJC_CLASS_$_FRCOpticalFlowEstimatorConfiguration  (from FRC)"
+    ],
+    "-dlopens": [
+      "/System/Library/PrivateFrameworks/DeepVideoProcessingCore.framework/Versions/A/DeepVideoProcessingCore [arm64e]:"
+    ]
+  }
+}

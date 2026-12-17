@@ -1,0 +1,8 @@
+/Applications/Compressor Creator Studio.app/Contents/Frameworks/Helium.framework/Versions/A/Helium [arm64]:
+        weak-link        /System/Library/PrivateFrameworks/FRC.framework/Versions/A/FRC
+/Applications/Compressor Creator Studio.app/Contents/Frameworks/HeliumSenso.framework/Versions/A/HeliumSenso [arm64]:
+                         /System/Library/PrivateFrameworks/FRC.framework/Versions/A/FRC
+/Applications/Final Cut Pro.app/Contents/Frameworks/Helium.framework/Versions/A/Helium [arm64]:
+        weak-link        /System/Library/PrivateFrameworks/FRC.framework/Versions/A/FRC
+/Applications/Final Cut Pro.app/Contents/Frameworks/HeliumSenso.framework/Versions/A/HeliumSenso [arm64]:
+                         /System/Library/PrivateFrameworks/FRC.framework/Versions/A/FRC

@@ -1,0 +1,107 @@
+{
+  "date": "2026-10-02",
+  "app_version": "5.0",
+  "app_build": "445222",
+  "files": [
+    {
+      "path": "/Applications/Compressor Creator Studio.app/Contents/Frameworks/Helium.framework/Versions/A/Helium",
+      "bytes": 25016688,
+      "sha256": "b7fae06bb74d7d67faafe0c358d2a89a6f97b37266ab1e39ffe89ed44aeb1c7e"
+    },
+    {
+      "path": "/Applications/Compressor Creator Studio.app/Contents/Frameworks/HeliumSenso.framework/Versions/A/HeliumSenso",
+      "bytes": 6735824,
+      "sha256": "ae18c042dcb57ab6df3388cc49728f0cd87000b7f1d8e1cf9de98396f3cfe409"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_decoder.espresso.weights",
+      "bytes": 676992,
+      "sha256": "4c0ee58b2aa7cfd8cccb8dbcde8fa93146797540c95ef3e158eb855b42ef3a80"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_feature_extractor.espresso.weights",
+      "bytes": 52416,
+      "sha256": "e9858bb28a767605b02e6044cc47cb6680d7746847c51c7f51f39d6c5218ec0d"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.weights",
+      "bytes": 895104,
+      "sha256": "d0eaa17417ae3a18a244f065457711ee50ac3c49a682c97449a6a6d48185407e"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.weights",
+      "bytes": 931968,
+      "sha256": "a3940f7284ab57d56e7ca3e8cfab45c92115f3034f3efe48b63964ca86509747"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.weights",
+      "bytes": 1005696,
+      "sha256": "a8c9df0121f64842e3d6ff47c31a76e0ac12dde17ac00216e682d216c036928b"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.weights",
+      "bytes": 1079424,
+      "sha256": "cdb0474f3fe6a8536c5ca51ae04d5d25fc12541b806ff69cfc6b9d0d8dff66bd"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.weights",
+      "bytes": 1153152,
+      "sha256": "ff504880486351227ca745e72a45d8bfce9ca4dd404603ed386164c73ec92b74"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.weights",
+      "bytes": 939712,
+      "sha256": "94968d11f1d6706626cf7123197f28974367f6e8eb05a7f2392bd2ee70976070"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/Networks/synthesis_net_GridNet_pyrlite.espresso.net",
+      "bytes": 3852,
+      "sha256": "25477cc49c18bcfc438e13ec3d8c74b1e8e5a1d7e4c316210a6b1be9e0cf5ad0"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_decoder.espresso.net",
+      "bytes": 1835,
+      "sha256": "1b2f4905b8b3eac1dc20d227a5e00e06f69a9cbdcccd42542c4337c69280b3a5"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/flow_adaptation_feature_extractor.espresso.net",
+      "bytes": 1363,
+      "sha256": "05c5d5fc8d0866704825cd78bf8136cc82c8dc69f66dde97fd334e1f8f5a24b7"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage1.espresso.net",
+      "bytes": 1432,
+      "sha256": "b4155087cdbe8c8d581acad29bf61fc55c47075b3c0d08582e6437a419d61249"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage2.espresso.net",
+      "bytes": 1462,
+      "sha256": "b655d7edc8c6d5ff32b4295cb2934281a81cae258891ecfb2f5654803f866558"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage3.espresso.net",
+      "bytes": 1968,
+      "sha256": "0e5e4a599bd2b0bd6e79c35c9bf69e46f5b83b3dba72fcb65c798f047d9ea532"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage4.espresso.net",
+      "bytes": 1963,
+      "sha256": "ad0b671eb9d8ba6f83e3bc534529f17a836f8da62ae4eb2c7242e6bd97b0a7a5"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_estimation_pyrlite_stage5.espresso.net",
+      "bytes": 1929,
+      "sha256": "b6e1187d1dafd047332ff10187de06f532983745f439bcbb6d207e3d14b1a377"
+    },
+    {
+      "path": "/System/Library/PrivateFrameworks/FRC.framework/Versions/A/Resources/NetworksOrig/optical_flow_feature_extractor_pyrlite.espresso.net",
+      "bytes": 1893,
+      "sha256": "0a54ab337464dca05d46fbdf954a2eeb37d4ec9d227456b33dab5e58e841e9aa"
+    }
+  ],
+  "helium_imports": [
+    "_OBJC_CLASS_$_FRCFrameInterpolator",
+    "_OBJC_CLASS_$_FRCFrameSynthesizer",
+    "_OBJC_CLASS_$_FRCOpticalFlowEstimator"
+  ]
+}
