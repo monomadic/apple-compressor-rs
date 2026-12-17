@@ -66,27 +66,77 @@ fn mae(a: &[u16], b: &[u16]) -> f64 {
         / a.len() as f64
 }
 
+/// A session that reports every step, unthrottled, to observe them all.
+fn stepped(settings: serde_json::Value) -> Box<dyn Session> {
+    paced(settings, std::time::Duration::ZERO)
+}
+fn paced(settings: serde_json::Value, every: std::time::Duration) -> Box<dyn Session> {
+    let mut s = FrcSession::new(W, H, serde_json::from_value(settings).unwrap()).unwrap();
+    s.report_every = every;
+    Box::new(s)
+}
+
+#[test]
+fn steps_inside_the_report_interval_are_not_reported() {
+    let frames = Arc::new(std::sync::Mutex::new(0));
+    let captured = frames.clone();
+    // Cancellation still runs at every step; only the reports are spaced out.
+    let mut s = paced(
+        serde_json::json!({"mode": "in-between"}),
+        std::time::Duration::from_secs(3600),
+    );
+    s.set_frame_progress_reporter(Arc::new(move |_| *captured.lock().unwrap() += 1));
+    for i in 0..3 {
+        s.process(frame(i, W, H)).unwrap();
+    }
+    assert_eq!(*frames.lock().unwrap(), 0);
+}
+
 #[test]
 fn progress_reports_actual_frame_work() {
     let events = Arc::new(std::sync::Mutex::new(Vec::new()));
     let frames = Arc::new(std::sync::Mutex::new(Vec::new()));
     let (captured, captured_frames) = (events.clone(), frames.clone());
-    let mut s = session("leave-one-out");
+    let mut s = stepped(serde_json::json!({"mode": "leave-one-out"}));
     s.set_progress_reporter(Arc::new(move |p| captured.lock().unwrap().push(p)));
     s.set_frame_progress_reporter(Arc::new(move |p| captured_frames.lock().unwrap().push(p)));
-    for i in 0..3 {
+    for i in 0..4 {
         s.process(frame(i, W, H)).unwrap();
     }
-    let events = events.lock().unwrap();
-    assert!(events.iter().any(|p| p.phase == "Estimating motion"));
-    assert!(events.iter().any(|p| p.phase == "Synthesizing frames"));
+    s.finish().unwrap();
+    // One estimate step and one synthesized phase per call, reported before each
+    // step; the last step is the call's return.
     let frames = frames.lock().unwrap();
-    assert!(frames.iter().any(|p| p.completed == 0 && p.total == 2));
-    assert!(frames.iter().any(|p| p.completed == 2 && p.total == 2));
+    assert_eq!(
+        frames
+            .iter()
+            .map(|p| (p.completed, p.total))
+            .collect::<Vec<_>>(),
+        [(0, 2), (1, 2), (0, 2), (1, 2)]
+    );
     assert!(
         frames
-            .windows(2)
-            .all(|w| w[1].completed >= w[0].completed || w[1].completed == 0)
+            .iter()
+            .all(|p| p.phase == "Interpolating" && p.frame_count() == 1)
+    );
+    // Between calls the phase only says whether work has started, so a host that
+    // logs phase changes logs a line per render, not per frame.
+    let events = events.lock().unwrap();
+    let phases: Vec<&str> = events.iter().map(|p| p.phase.as_str()).collect();
+    // Leave-one-out needs three frames before it can rebuild the middle one.
+    assert_eq!(
+        phases,
+        [
+            "Waiting for the next frame",
+            "Waiting for the next frame",
+            "Interpolating",
+            "Interpolating",
+            "Complete · 2 of 4 frames interpolated"
+        ]
+    );
+    assert_eq!(
+        phases.last().copied(),
+        Some("Complete · 2 of 4 frames interpolated")
     );
     assert!(matches!(
         Interpolate.capabilities().input,
@@ -95,6 +145,39 @@ fn progress_reports_actual_frame_work() {
             after: 1
         }
     ));
+}
+
+#[test]
+fn retime_progress_counts_every_frame_the_call_returns() {
+    let frames = Arc::new(std::sync::Mutex::new(Vec::new()));
+    let captured = frames.clone();
+    let mut s = stepped(serde_json::json!({"mode": "retime", "target": "4x"}));
+    s.set_frame_progress_reporter(Arc::new(move |p| captured.lock().unwrap().push(p)));
+    let out = run(s, 3);
+    assert_eq!(out.len(), 12);
+    let frames = frames.lock().unwrap();
+    // 4 outputs per pair (the source frame and three phases); 1 estimate + 3 phases.
+    assert!(!frames.is_empty());
+    assert!(frames.iter().all(|p| p.frame_count() == 4 && p.total == 4));
+}
+
+#[test]
+fn cancelling_mid_call_stops_before_the_next_step() {
+    let mut s = stepped(serde_json::json!({"mode": "retime", "target": "4x"}));
+    s.configure_input_rate([24, 1]).unwrap();
+    let token = s.cancellation();
+    let steps = Arc::new(std::sync::Mutex::new(Vec::new()));
+    let seen = steps.clone();
+    // Cancel from inside the call, as the estimate is about to run.
+    s.set_frame_progress_reporter(Arc::new(move |p| {
+        seen.lock().unwrap().push(p.completed);
+        token.cancel();
+    }));
+    s.process(frame(0, W, H)).unwrap();
+    let err = s.process(frame(1, W, H)).err().unwrap();
+    assert_eq!(err, "processor cancelled");
+    assert_eq!(*steps.lock().unwrap(), [0], "no step ran after the cancel");
+    assert_eq!(s.progress().phase, "cancelled");
 }
 
 #[test]
@@ -333,8 +416,9 @@ fn vfr_uses_timestamp_phase_and_keeps_duration() {
             FloatFrame::from_legacy(b.clone()).unwrap(),
         );
         let px = e
-            .run_many(&fa, &fb, &[1.0 / 3.0], &|_| {})
+            .run_many(&fa, &fb, &[1.0 / 3.0], &mut |_| Ok(()))
             .unwrap()
+            .0
             .remove(0);
         fa.with_pixels(px).legacy().pixels
     };

@@ -28,6 +28,14 @@ pub fn factories() -> Vec<Box<dyn Factory>> {
     vec![Box::new(Interpolate)]
 }
 
+/// The one phase name of steady work, in frame reports and between calls alike,
+/// so a host that logs phase changes logs one line per render, not per frame.
+const WORKING: &str = "Interpolating";
+/// Frame progress is reported at most this often. Cancellation is checked at every
+/// step regardless; a call shorter than this reports nothing, so a fast clip does not
+/// fill a line-per-change log with steps nobody could read.
+const REPORT_EVERY: std::time::Duration = std::time::Duration::from_millis(100);
+
 // ---------------------------------------------------------------------------------------
 // Frames
 
@@ -354,7 +362,13 @@ impl Factory for Interpolate {
         if !(16..=8192).contains(&w) || !(16..=8192).contains(&h) {
             return Err("Apple FRC needs 16..8192 x 16..8192 frames".into());
         }
-        Ok(Box::new(FrcSession {
+        Ok(Box::new(FrcSession::new(w, h, settings)?))
+    }
+}
+
+impl FrcSession {
+    fn new(w: usize, h: usize, settings: Settings) -> Result<Self> {
+        Ok(FrcSession {
             engine: Engine::open(w, h)?,
             settings,
             w,
@@ -367,10 +381,13 @@ impl Factory for Interpolate {
             finished: false,
             failed: false,
             completed: 0,
+            generated: 0,
+            repaired: 0,
             reporter: None,
             frame_reporter: None,
+            report_every: REPORT_EVERY,
             cancel: Cancellation::default(),
-        }))
+        })
     }
 }
 
@@ -405,22 +422,27 @@ struct Engine {
 }
 impl Engine {
     fn open(w: usize, h: usize) -> Result<Self> {
+        // FRC.framework's own per-call statistics lines would bury the host's output.
+        frc::quiet_framework_log();
         Ok(Self {
             frc: frc::Frc::new(w, h)?,
             cached: None,
         })
     }
+    /// `step(done)` runs before the motion estimate (0), before synthesis (1) and
+    /// before reading the frames back (1 + phases); an error from it stops there.
     fn estimate_and_synthesize(
         &mut self,
         a: &frc::Image,
         b: &frc::Image,
         phases: &[f32],
-        step: &dyn Fn(&str),
+        step: &mut dyn FnMut(u64) -> Result<()>,
     ) -> Result<Vec<Arc<Vec<f32>>>> {
-        step("Estimating motion");
+        step(0)?;
         let flows = self.frc.estimate(a, b)?;
-        step("Synthesizing frames");
+        step(1)?;
         let frames = self.frc.synthesize_many(&flows, a, b, phases)?;
+        step(1 + phases.len() as u64)?;
         Ok(frames
             .iter()
             .map(|f| f.read_rgb_f32().map(Arc::new))
@@ -434,16 +456,19 @@ impl Engine {
         Ok(self.frc.image_from_rgb_f32(&f.pixels)?)
     }
     /// One flow estimate for the pair, then every phase in one synthesis call.
+    /// Returns the frames and how many of them were re-synthesized after a broken
+    /// first attempt. `step` as for [`Engine::estimate_and_synthesize`]; it is not
+    /// called past the first attempt, so its counts never go back.
     fn run_many(
         &mut self,
         a: &FloatFrame,
         b: &FloatFrame,
         phases: &[f32],
-        step: &dyn Fn(&str),
-    ) -> Result<Vec<Arc<Vec<f32>>>> {
+        step: &mut dyn FnMut(u64) -> Result<()>,
+    ) -> Result<(Vec<Arc<Vec<f32>>>, u64)> {
         if phases.is_empty() {
             self.cached = None;
-            return Ok(vec![]);
+            return Ok((vec![], 0));
         }
         let ia = match self.cached.take() {
             Some((pts, tb, img)) if pts == a.pts && tb == a.time_base => img,
@@ -452,13 +477,17 @@ impl Engine {
         let ib = self.image(b)?;
         let suspect = |p: &[f32]| gross(p, &a.pixels, &b.pixels, a.width, a.height);
         let mut out = self.estimate_and_synthesize(&ia, &ib, phases, step)?;
+        let mut repaired = 0;
         if out.iter().any(|p| suspect(p)) {
             // A suspicious frame is either a transient FRC failure (the December 16
             // report's broken frame did not recur) or FRC's real answer for content it
             // handles badly (pure noise, for example). Run the pair again on a fresh
             // synthesizer: a transient failure does not reproduce, a real answer does.
             self.frc.reset()?;
-            let again = self.estimate_and_synthesize(&ia, &ib, phases, step)?;
+            // The first attempt already reached the last step; repeating it keeps the
+            // count where it is and still stops the second attempt between its steps.
+            let last = 1 + phases.len() as u64;
+            let again = self.estimate_and_synthesize(&ia, &ib, phases, &mut |_| step(last))?;
             for (k, (first, second)) in out.iter_mut().zip(again).enumerate() {
                 if !suspect(first) {
                     continue;
@@ -472,6 +501,7 @@ impl Engine {
                     ));
                 }
                 if !stable {
+                    repaired += 1;
                     eprintln!(
                         "apple.frc: discarded a broken frame (phase {} between pts {} and {}); \
                          re-synthesized it",
@@ -482,7 +512,7 @@ impl Engine {
             }
         }
         self.cached = Some((b.pts, b.time_base, ib));
-        Ok(out)
+        Ok((out, repaired))
     }
 }
 
@@ -545,63 +575,51 @@ struct FrcSession {
     finished: bool,
     failed: bool,
     completed: u64,
+    /// Output frames FRC synthesized (the rest are source frames).
+    generated: u64,
+    /// Synthesized frames discarded as broken and made again.
+    repaired: u64,
     cancel: Cancellation,
     reporter: Option<ProgressReporter>,
     frame_reporter: Option<FrameProgressReporter>,
+    report_every: std::time::Duration,
 }
 
 impl FrcSession {
-    /// Report phase-local and whole-call progress. `done` of `total` steps, `frames` outputs.
-    fn report(&self, phase: &str, done: u64, total: u64, frames: u64) {
-        if let Some(r) = &self.reporter {
-            r(Progress {
-                phase: phase.into(),
-                completed: done,
-                total: Some(total),
-            });
-        }
-        if let Some(r) = &self.frame_reporter {
-            r(FrameProgress {
-                phase: phase.into(),
-                completed: done.min(total),
-                total,
-                frames,
-            });
-        }
-    }
-    /// Interpolate `phases` between `a` and `b`, reporting progress as 3 steps
-    /// (estimate, synthesize, done).
+    /// Interpolate `phases` between `a` and `b` for a call that returns `frames`
+    /// outputs. The call's frame progress counts the motion estimate as one step and
+    /// each synthesized phase as one; cancellation stops it between those steps.
     fn interpolate(
         &mut self,
         a: &FloatFrame,
         b: &FloatFrame,
         phases: &[f32],
+        frames: u64,
     ) -> Result<Vec<Arc<Vec<f32>>>> {
-        let frames = phases.len() as u64;
-        let step = std::cell::Cell::new(0u64);
-        let reporter = self.reporter.clone();
-        let frame_reporter = self.frame_reporter.clone();
-        let report = |phase: &str| {
-            let done = step.get();
-            step.set(done + 1);
-            if let Some(r) = &reporter {
-                r(Progress {
-                    phase: phase.into(),
-                    completed: done,
-                    total: Some(2),
-                });
-            }
-            if let Some(r) = &frame_reporter {
+        let total = 1 + phases.len() as u64;
+        let cancel = self.cancel.clone();
+        let reporter = self.frame_reporter.clone();
+        let every = self.report_every;
+        let mut last = std::time::Instant::now();
+        let (out, repaired) = self.engine.run_many(a, b, phases, &mut |done| {
+            cancel.check()?;
+            // The last step needs no report: the host finishes the frame on return.
+            if let Some(r) = reporter
+                .as_ref()
+                .filter(|_| done < total && last.elapsed() >= every)
+            {
+                last = std::time::Instant::now();
                 r(FrameProgress {
-                    phase: phase.into(),
-                    completed: done.min(2),
-                    total: 2,
+                    phase: WORKING.into(),
+                    completed: done,
+                    total,
                     frames,
                 });
             }
-        };
-        let out = self.engine.run_many(a, b, phases, &report)?;
-        self.report("Interpolated", 2, 2, frames);
+            Ok(())
+        })?;
+        self.generated += out.len() as u64;
+        self.repaired += repaired;
         Ok(out)
     }
 
@@ -642,7 +660,7 @@ impl FrcSession {
                             "timestamp spacing cannot be represented as an FRC phase".into()
                         );
                     }
-                    let pixels = self.interpolate(&a, &input, &[phase])?.remove(0);
+                    let pixels = self.interpolate(&a, &input, &[phase], 1)?.remove(0);
                     out.push(mid.with_pixels(pixels));
                     self.held.remove(0);
                 }
@@ -652,7 +670,7 @@ impl FrcSession {
                 self.started = true;
                 if let Some(prev) = self.held.pop() {
                     let pixels = self
-                        .interpolate(&prev, &input, &[self.settings.phase])?
+                        .interpolate(&prev, &input, &[self.settings.phase], 1)?
                         .remove(0);
                     out.push(prev.with_pixels(pixels));
                 }
@@ -727,8 +745,9 @@ impl FrcSession {
             }
         }
         self.cancel.check()?;
+        let frames = (to - from) as u64;
         let mut pixels = match b {
-            Some(b) if !phases.is_empty() => self.interpolate(a, b, &phases)?,
+            Some(b) if !phases.is_empty() => self.interpolate(a, b, &phases, frames)?,
             _ => vec![],
         }
         .into_iter();
@@ -756,6 +775,10 @@ impl FrcSession {
         if result.is_err() {
             self.failed = true;
             self.held.clear();
+        }
+        // The closing summary (or why it stopped), whichever mode ran.
+        if let Some(report) = &self.reporter {
+            report(self.progress());
         }
         result
     }
@@ -799,9 +822,6 @@ impl FrcSession {
             .filter(|_| !single_passthrough);
         let out: Vec<FloatFrame> = last.into_iter().collect();
         self.completed += out.len() as u64;
-        if let Some(report) = &self.reporter {
-            report(self.progress());
-        }
         Ok(out)
     }
 
@@ -889,6 +909,8 @@ impl Session for FrcSession {
         self.finished = false;
         self.failed = false;
         self.completed = 0;
+        self.generated = 0;
+        self.repaired = 0;
         self.reporter = None;
         self.frame_reporter = None;
         self.cancel = Cancellation::default();
@@ -903,17 +925,28 @@ impl Session for FrcSession {
     fn progress(&self) -> Progress {
         Progress {
             phase: if self.cancel.check().is_err() {
-                "cancelled"
+                "cancelled".into()
             } else if self.failed {
-                "failed"
+                "failed".into()
             } else if self.finished {
-                "complete"
-            } else if self.held.len() < 2 {
-                "Waiting for neighbouring frames"
+                let repaired = match self.repaired {
+                    0 => String::new(),
+                    1 => " · 1 broken frame re-synthesized".into(),
+                    n => format!(" · {n} broken frames re-synthesized"),
+                };
+                format!(
+                    "Complete · {} of {} frames interpolated{repaired}",
+                    self.generated, self.completed
+                )
+            } else if match self.settings.mode {
+                // A retime can pass source frames through without synthesizing any.
+                Mode::Retime => self.completed == 0,
+                _ => self.generated == 0,
+            } {
+                "Waiting for the next frame".into()
             } else {
-                "Processing frames"
-            }
-            .into(),
+                WORKING.into()
+            },
             completed: self.completed,
             total: self.finished.then_some(self.completed),
         }

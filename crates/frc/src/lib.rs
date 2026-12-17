@@ -43,6 +43,9 @@ use std::panic::AssertUnwindSafe;
 use std::ptr::NonNull;
 use std::sync::OnceLock;
 
+mod log;
+pub use log::quiet_framework_log;
+
 pub const FRAMEWORK: &str = "/System/Library/PrivateFrameworks/FRC.framework/FRC";
 
 #[derive(Debug, Clone, PartialEq)]

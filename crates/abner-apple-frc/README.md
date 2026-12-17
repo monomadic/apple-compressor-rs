@@ -31,4 +31,11 @@ cargo test --release --manifest-path crates/abner-apple-frc/Cargo.toml
 cargo clippy --all-targets --manifest-path crates/abner-apple-frc/Cargo.toml -- -D warnings
 ```
 
-The tests run FRC on the GPU and Neural Engine. FRC logs its frame statistics through NSLog to stderr; that noise is expected.
+The tests run FRC on the GPU and Neural Engine.
+
+## Progress, cancellation and log output
+
+- Each call reports frame progress in steps: the motion estimate, then the synthesized phases (one FRC call). Reports are spaced at least 100 ms apart, so fast calls report none and a line-per-change log stays readable.
+- The phase name is `Interpolating` while working and between calls (`Waiting for the next frame` before the first pair), so a host that logs phase changes logs one line per render. When the stream finishes it reads, for example, `Complete · 96 of 192 frames interpolated`, adding how many broken frames were re-synthesized when there were any.
+- Cancellation is checked before the estimate, before synthesis and before the frames are read back, including during a broken-frame retry. Measured 2026-12-17 on macOS 26.5 (M4 Pro), cancel to return: at most 22 ms at 1080p 2x and 98 ms at 4K 4x, against 40 ms and 217 ms before. The synthesis call itself cannot be interrupted.
+- FRC.framework prints its own NSLog lines: an `Using ANE runtime compilation` notice per compiled model and a `Mean: …, STD: …` statistics line per synthesis. The session filters exactly those (`frc::quiet_framework_log`, process-wide; every other NSLog line is still written to stderr). Set `APPLE_FRC_LOG=1` to keep them.
